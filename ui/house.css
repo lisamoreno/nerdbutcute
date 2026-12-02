@@ -1,0 +1,537 @@
+
+  :root {
+    color-scheme: dark;
+    /* Dark: navy, jewel categories, three flat metals (gold --ink, platinum --accent, steel --border). Navy since 2026-10-06; orange removed 2026-10-30. Names are slot names, not hues: --orange holds tourmaline here and --yellow holds peridot (the pink theme keeps a literal orange, so the names stay). Text tier measures 4.8+:1 on --panel and --bg; the deepest gems appear only in shadows and the .cos slab. */
+    --bg: #08141f;
+    --panel: #0e1e2d;
+    --panel-hover: #14283b;
+    --border: #4f86a8;
+    --hairline: #1d3347;
+    --ink: #e8b923;
+    --ink-muted: #e8b923;
+    --accent: #c5d0dc;
+    --accent-2: #4fc1b0;
+    --red: #ed5353;
+    --orange: #e24fb5;
+    --yellow: #abcf2e;
+    --green: #22a165;
+    --blue: #5189e6;
+    --violet: #a076d2;
+    --grid-line: rgba(79, 193, 176, 0.07);
+    --shadow: 4px 4px 0 #057347;
+    --shadow-hover: 6px 6px 0 #215db3;
+    --font-display: 'Orbitron', 'Play', ui-sans-serif, sans-serif;
+    --font-sans: 'Play', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-mono: 'Sometype Mono', ui-monospace, 'SFMono-Regular', monospace;
+    --fs-xs: 0.875rem;
+    --fs-sm: 0.975rem;
+    --fs-base: 1rem;
+    --fs-md:   1.15rem;
+    --fs-lg:   1.4rem;
+    --fs-xl:   1.8rem;
+    --fs-2xl:  2.4rem;
+    --fs-3xl:  clamp(2.4rem, 5.5vw, 4rem);
+    --fw-body: 400;
+    --fw-strong: 700;
+  }
+
+  /* Type scale is rem-anchored so the reader's own browser font-size
+     preference applies. px sizes ignore it entirely; that is why a
+     "Large" browser setting had no effect on earlier versions.
+     --fs-scale is the house bump for TV / far-viewing distance and is
+     re-set by the A-/A+ control, persisted in localStorage. */
+  html {
+    font-size: calc(100% * var(--fs-scale, 1.25));
+  }
+
+  /* Light: B&W graphite paper for printing. NEVER white: pure white on screen is physically
+     painful for this user, and print safety is handled by the
+     chrome-print-safe block below, not by the screen tokens. */
+  html[data-theme="light"] {
+    color-scheme: light;
+    --bg: #d6d6d6;
+    --panel: #e2e2e2;
+    --panel-hover: #dcdcdc;
+    --border: #111111;
+    --hairline: #a8a8a8;
+    --ink: #111111;
+    --ink-muted: #3d3d3d;
+    --accent: #111111;
+    --accent-2: #555555;
+    --red: #1a1a1a;
+    --orange: #2e2e2e;
+    --yellow: #444444;
+    --green: #222222;
+    --blue: #333333;
+    --violet: #3a3a3a;
+    --grid-line: rgba(17, 17, 17, 0.07);
+    --shadow: 4px 4px 0 #111111;
+    --shadow-hover: 6px 6px 0 #555555;
+  }
+
+  /* Pink — rose paper and rose panels, sampled from the user's reference
+     design. NEVER white anywhere: not the page, not a panel, not a chip,
+     not an input. Print safety lives in chrome-print-safe, not here. */
+  html[data-theme="pink"] {
+    color-scheme: light;
+    --bg: #eeb7cc;
+    --panel: #f6cad9;
+    --panel-hover: #f2c1d3;
+    --border: #2d0e20;
+    --hairline: #d9a3bb;
+    --ink: #2d0e20;
+    --ink-muted: #7c3b56;
+    --accent: #841243;
+    --accent-2: #641239;
+    --red: #a8102f;
+    --orange: #ad3f08;
+    --yellow: #6b5200;
+    --green: #06603c;
+    --blue: #0a4790;
+    --violet: #52309f;
+    --grid-line: rgba(132, 18, 67, 0.10);
+    --shadow: 4px 4px 0 #2d0e20;
+    --shadow-hover: 6px 6px 0 #841243;
+  }
+
+  /* CLAUDE.md rule 1: nothing ever breaks. A word, path, identifier or date
+     must never split across lines, so hyphenation and mid-word breaking are
+     off globally. Specificity 0, so a scoped `overflow-wrap: anywhere` on a
+     single atomic block (a bare pre, a fixed-width bar label) still wins. */
+  * {
+    margin: 0; padding: 0; box-sizing: border-box;
+    hyphens: none; -webkit-hyphens: none;
+    overflow-wrap: normal; word-break: normal;
+  }
+
+  /* Atomic tokens that must wrap as one unit: paths, dates, figures, SKUs. */
+  .nb { white-space: nowrap; }
+
+  /* -webkit-font-smoothing: antialiased is deliberately absent — it thins
+     text on macOS and was part of Lisa's "light-weight" complaint. */
+  html, body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    min-height: 100vh;
+  }
+  body {
+    font-size: var(--fs-base);
+    font-weight: var(--fw-body);
+  }
+
+  /* Blueprint grid — faint, fixed, sits behind the panels like graph paper. */
+  body {
+    background-image:
+      linear-gradient(var(--grid-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+    background-size: 56px 56px;
+    background-attachment: fixed;
+  }
+
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 48px 32px 80px;
+  }
+
+  /* Header */
+  header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 56px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .brand-mark {
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    background: linear-gradient(135deg, var(--red), var(--orange), var(--yellow), var(--green), var(--blue), var(--violet), var(--accent-2));
+    color: var(--bg);
+    border: 1px solid var(--border);
+  }
+  .brand-name {
+    font-family: var(--font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-size: var(--fs-sm);
+  }
+  .brand-name em { font-style: normal; color: var(--accent); }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border: 1px solid var(--border);
+    color: var(--accent);
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-strong);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+    background: transparent;
+  }
+  .badge-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+
+  h1 {
+    font-family: var(--font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: var(--fs-3xl);
+    line-height: 1.02;
+    letter-spacing: -0.01em;
+    margin-bottom: 14px;
+    max-width: 16ch;
+  }
+  h1 em, h2 em { font-style: normal; color: var(--accent); }
+
+  .subtitle {
+    font-size: var(--fs-md);
+    color: var(--ink-muted);
+    max-width: 640px;
+    line-height: 1.55;
+  }
+  .subtitle br { display: block; content: ""; margin-top: 6px; }
+
+  /* Theme switch - three first-class modes, one click to any of them.
+     A cycle button hid the third mode behind two clicks and gave no way to
+     see which mode was active. */
+  .theme-switch {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    z-index: 10;
+    display: flex;
+    gap: 6px;
+  }
+  .theme-switch button {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    border: 1px solid var(--border);
+    background: var(--panel);
+    color: var(--ink-muted);
+    box-shadow: var(--shadow);
+    font-size: var(--fs-md);
+    line-height: 1;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .theme-switch button:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-hover); }
+  .theme-switch button[aria-pressed="true"] {
+    color: var(--accent);
+    background: var(--panel-hover);
+    box-shadow: var(--shadow-hover);
+  }
+  .theme-switch button:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+  @media print { .theme-switch { display: none; } }
+
+  /* Text-size control — separate from theme switch, same 38px square
+     button styling. Sits to the left of the theme switch so the two
+     groups never collide. */
+  .text-size-switch {
+    position: fixed;
+    top: 16px;
+    right: 154px;
+    z-index: 10;
+    display: flex;
+    gap: 6px;
+  }
+  .text-size-switch button {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    border: 1px solid var(--border);
+    background: var(--panel);
+    color: var(--ink-muted);
+    box-shadow: var(--shadow);
+    font-family: var(--font-mono);
+    font-size: var(--fs-sm);
+    font-weight: var(--fw-strong);
+    line-height: 1;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .text-size-switch button:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-hover); }
+  .text-size-switch button:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+  @media print { .text-size-switch { display: none; } }
+
+  /* Stats bar */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+    margin: 48px 0 40px;
+  }
+  .stat {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    padding: 20px 22px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .stat:hover { transform: translate(-2px, -2px); box-shadow: var(--shadow-hover); }
+  .stat-num {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: var(--fs-2xl);
+    line-height: 1;
+    color: var(--accent);
+  }
+  .stat-label {
+    margin-top: 8px;
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-strong);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+
+  /* Divider */
+  .divider {
+    height: 1px;
+    background: var(--hairline);
+    margin: 40px 0;
+  }
+
+  /* Section headers */
+  h2 {
+    font-family: var(--font-display);
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: var(--fs-xl);
+    margin-bottom: 18px;
+    letter-spacing: -0.01em;
+  }
+
+  /* Content cards — square corners, 1px border, hard offset shadow */
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    padding: 22px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+  }
+  .card:hover {
+    background: var(--panel-hover);
+    transform: translate(-2px, -2px);
+    box-shadow: var(--shadow-hover);
+  }
+  .card h3 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: var(--fs-lg);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .card p { color: var(--ink-muted); line-height: 1.55; font-size: var(--fs-base); }
+
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+  }
+  .card-grid > .card:nth-child(7n + 1) { border-color: var(--red); box-shadow: 4px 4px 0 var(--red); }
+  .card-grid > .card:nth-child(7n + 2) { border-color: var(--orange); box-shadow: 4px 4px 0 var(--orange); }
+  .card-grid > .card:nth-child(7n + 3) { border-color: var(--yellow); box-shadow: 4px 4px 0 var(--yellow); }
+  .card-grid > .card:nth-child(7n + 4) { border-color: var(--green); box-shadow: 4px 4px 0 var(--green); }
+  .card-grid > .card:nth-child(7n + 5) { border-color: var(--blue); box-shadow: 4px 4px 0 var(--blue); }
+  .card-grid > .card:nth-child(7n + 6) { border-color: var(--violet); box-shadow: 4px 4px 0 var(--violet); }
+  .card-grid > .card:nth-child(7n) { border-color: var(--accent-2); box-shadow: 4px 4px 0 var(--accent-2); }
+
+  /* Footer */
+  footer {
+    margin-top: 80px;
+    text-align: center;
+    font-size: var(--fs-sm);
+    color: var(--ink-muted);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  footer em { font-style: normal; color: var(--accent); }
+
+
+
+  @page { size: letter portrait; margin: 12mm; }
+  @media print {
+    /* PRINT KEEPS THE DESIGN.
+       Chrome needs exactly three things from a print sheet: a light ground
+       (a dark page burns a whole toner cartridge and most printers drop the
+       background entirely, leaving light text on bare paper), backgrounds
+       that actually render, and content that does not straddle a page break.
+       It does NOT need a different typeface, a different palette, or the
+       loss of every border and rule. The old block forced Arial and a light fill, and
+       #111 on every element, which is why a printed page looked like a
+       different document. Everything below preserves the house style. */
+
+    /* Force color/background printing. Without this Chrome silently drops
+       every background-color, and a bordered card prints as bare text. */
+    html { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    *, *::before, *::after { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+
+    /* PAPER PALETTE: pure black ink on no fill. Surfaces are transparent so
+       the paper shows through (never white, never a tint); every category
+       color maps to a gray so charts stay legible on a mono printer. */
+    :root,
+    html[data-theme="dark"],
+    html[data-theme="light"],
+    html[data-theme="pink"] {
+      color-scheme: light;
+      --bg: transparent;
+      --panel: transparent;
+      --panel-hover: transparent;
+      --border: #111111;
+      --hairline: #555555;
+      --ink: #111111;
+      --ink-muted: #3d3d3d;
+      --accent: #111111;
+      --accent-2: #555555;
+      --red: #1a1a1a;
+      --orange: #2e2e2e;
+      --yellow: #444444;
+      --green: #222222;
+      --blue: #333333;
+      --violet: #3a3a3a;
+      --grid-line: transparent;
+      /* Shadows flatten: a 4px offset block prints as a smear and eats ink.
+         The 1px border carries the card edge instead. */
+      --shadow: none;
+      --shadow-hover: none;
+    }
+
+    /* Only kill what genuinely breaks on paper. Fonts, colors, and borders
+       are NOT in this list. */
+    *, *::before, *::after {
+      animation: none !important;
+      transition: none !important;
+      transform: none !important;
+      box-shadow: none !important;
+      filter: none !important;
+      backdrop-filter: none !important;
+      position: static !important;
+    }
+
+    /* Orbitron and Play are Google-hosted; Chrome has them cached from the
+       screen render and prints them fine. Fallbacks are named in case the
+       print job runs offline. */
+    html, body {
+      width: auto !important;
+      min-height: 0 !important;
+      background: none !important;
+      background-image: none !important;
+      background-attachment: scroll !important;
+      color: var(--ink) !important;
+      font-size: 10.5pt !important;
+    }
+    h1, h2, h3, .brand-name, .stat-value, .badge, .chip, .area-name {
+      font-family: 'Orbitron', 'Futura', 'Trebuchet MS', sans-serif !important;
+    }
+    code, kbd, pre, .mono, .nb {
+      font-family: 'Sometype Mono', ui-monospace, SFMono-Regular, Menlo, monospace !important;
+    }
+
+    /* Interactive chrome has no meaning on paper. Everything else stays. */
+    .theme-switch, .theme-toggle, .text-size-switch, .print-hide,
+    .nav-toc, nav, button, .copy-btn, .copy-all-btn,
+    .drawer-controls { display: none !important; }
+
+    .container {
+      width: auto !important;
+      max-width: none !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+    header { margin: 0 0 7mm !important; }
+    .brand { margin-bottom: 3mm !important; }
+    h1 { max-width: none !important; font-size: 22pt !important; }
+    .subtitle { max-width: none !important; font-size: 10pt !important; }
+    h1, h2, h3 { break-after: avoid-page; page-break-after: avoid; }
+    h2 { margin-bottom: 3mm !important; font-size: 15pt !important; }
+    h3 { font-size: 12pt !important; }
+    section { break-inside: auto !important; page-break-inside: auto !important; margin-top: 7mm !important; }
+
+    /* Multi-column grids collapse to one column: a 3-up grid at 190mm gives
+       ~60mm columns, too narrow for the type, and grid tracks cannot break
+       across pages cleanly. */
+    /* Two columns, not one. display:block here put every stat on its own
+       full-width row and turned a 7-page report into 31 pages. Two tracks
+       at 190mm gives ~92mm columns, wide enough for the type. */
+    .stats, .card-grid, .glance-grid, .mini-stats {
+      display: grid !important;
+      grid-template-columns: 1fr 1fr !important;
+      gap: 4mm !important;
+    }
+    .charts-row, .glance-sections, .project-areas, .features-section,
+    .patterns-section, .horizon-section, .friction-categories, .big-wins,
+    .copyable-prompt-section { display: block !important; }
+
+    /* Every independent unit stays whole on one page and KEEPS its
+       square corners, 1px border, and panel fill. This is the house style
+       surviving the print, which is the entire point. */
+    .stat, .card, .print-unit, .chart-card, .session, .feature-card,
+    .pattern-card, .horizon-card, .friction-category, .big-win, .mini-stat,
+    .glance-section, .glance-card, .claude-md-item, .copyable-prompt-row,
+    tr, pre, blockquote, figure {
+      break-inside: avoid-page;
+      page-break-inside: avoid;
+    }
+    .stat, .card, .chart-card, .session, .feature-card, .pattern-card,
+    .horizon-card, .friction-category, .big-win, .mini-stat,
+    .glance-section, .glance-card, .claude-md-item, .copyable-prompt-row {
+      width: auto !important;
+      min-height: 0 !important;
+      margin: 0 0 4mm !important;
+      padding: 4mm !important;
+      background: none !important;
+      border: 1px solid var(--border) !important;
+      border-radius: 0 !important;
+      color: var(--ink) !important;
+    }
+
+    /* Bars print in ink; series stay distinct by their gray tokens and labels. */
+    .bar-track { border: 1px solid var(--hairline) !important; background: none !important; }
+    .bar-fill  { background: var(--accent) !important; }
+    .chip {
+      border: 1px solid var(--border) !important;
+      background: none !important;
+      color: var(--ink) !important;
+      border-radius: 0 !important;
+    }
+
+    /* A print job must contain the whole report, so the beforeprint handler
+       opens every drawer; these rules flatten the twisty back to a heading. */
+    .drawer, .card-drawer {
+      border: 1px solid var(--border) !important;
+      background: none !important;
+      break-inside: auto;
+    }
+    .drawer-head, .card-drawer-head {
+      background: none !important;
+      color: var(--ink) !important;
+    }
+    .drawer-head::before, .card-drawer-head::before { content: "" !important; }
+    .drawer-body > h2 { display: block !important; }
+
+    footer { margin-top: 7mm !important; color: var(--ink-muted) !important; font-size: 8.5pt !important; }
+  }
+

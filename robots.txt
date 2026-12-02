@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nerdbutcute.com/sitemap.xml

@@ -252,17 +252,17 @@
   <p class="lede">Nerd But Cute publishes original developer and productivity cheat sheets to its own Pinterest boards. This page says exactly what data moves, and what never does.</p>
   <div class="stamps">
     <span class="chip">SITE <b>nerdbutcute.com</b></span>
-    <span class="chip">EFFECTIVE <b class="nb">2026-08-20</b></span>
-    <span class="chip">DATA COLLECTED FROM VISITORS <b>NONE</b></span>
+    <span class="chip">EFFECTIVE <b class="nb">2026-12-02</b></span>
+    <span class="chip">FEEDBACK <b>OPTIONAL</b></span>
   </div>
 </header>
 
 <!-- ============ 1. WHAT MOVES ============ -->
 <section class="print-unit">
-  <h2>What actually moves</h2>
+  <h2>What moves through Pinterest</h2>
   <div class="card">
     <figure>
-      <svg viewBox="0 0 820 178" role="img" aria-label="Data flow: our own pin files go out to Pinterest; our own pin counts come back; nothing else crosses.">
+      <svg viewBox="0 0 820 178" role="img" aria-label="Data flow: our own pin files go out to Pinterest; our own pin counts come back.">
         <rect class="svgbox" x="8"   y="30" width="180" height="52"/>
         <text class="svgtext" x="98" y="52" text-anchor="middle">OUR PIN FILES</text>
         <text class="svgdim"  x="98" y="68" text-anchor="middle">images + captions we wrote</text>
@@ -285,7 +285,7 @@
         <text class="svgdim" x="566" y="116" text-anchor="middle">impressions and saves on our own pins, read back weekly</text>
 
         <rect class="svghit" x="8" y="132" width="804" height="36"/>
-        <text class="svgtext" x="410" y="155" text-anchor="middle">NOTHING ELSE CROSSES THIS LINE</text>
+        <text class="svgtext" x="410" y="155" text-anchor="middle">OUR PINTEREST PUBLISHING FLOW</text>
       </svg>
     </figure>
     <ul>
@@ -296,12 +296,18 @@
   </div>
 </section>
 
+<section class="print-unit">
+<h2>Voting and sending questions</h2>
+<div class="card"><p>When you vote for a video, we store the pin and a random browser ID so repeat votes from that browser count once. The site can keep that ID on your device. The gallery shows total votes.</p>
+<p>When you send a topic idea or a question for Lisa, we store your message, its category, the pin, the browser ID, and the time. Lisa can read these submissions privately in the site's Cloudflare database and use them to plan tutorials. You can browse without submitting anything. Please leave contact details and sensitive information out of the message.</p>
+<p>Cloudflare processes requests and temporarily limits frequent submissions by IP. The feedback database stores the browser ID and does not store IP addresses. Clearing your browser storage removes the local ID.</p></div>
+</section>
 <!-- ============ 2. WHAT WE NEVER COLLECT ============ -->
 <section class="print-unit">
   <h2>What we never collect</h2>
   <div class="card">
     <div class="grid2">
-      <div class="tile no"><div class="k">&#215; VISITOR DATA</div><div class="v">No analytics script, no pixel, no cookie is set by this site.</div></div>
+      <div class="tile no"><div class="k">&#215; AD TRACKERS</div><div class="v">No analytics script, no pixel, no cookie is set by this site.</div></div>
       <div class="tile no"><div class="k">&#215; ACCOUNTS</div><div class="v">There is nothing to sign up for, so no email or password exists.</div></div>
       <div class="tile no"><div class="k">&#215; THIRD-PARTY USERS</div><div class="v">The API token reaches one account: our own.</div></div>
       <div class="tile no"><div class="k">&#215; PAYMENTS</div><div class="v">Nothing is sold here, so no card or billing data is handled.</div></div>
@@ -353,7 +359,7 @@
   <h2>How long anything is kept</h2>
   <div class="card">
     <figure>
-      <svg viewBox="0 0 820 108" role="img" aria-label="Retention timeline: pin copy kept indefinitely, analytics 24 months, server logs 30 days, visitor data zero.">
+      <svg viewBox="0 0 820 108" role="img" aria-label="Retention timeline: pin copy kept indefinitely, analytics 24 months, server logs 30 days, submitted feedback retained for tutorial planning.">
         <line class="svgline" x1="8" y1="86" x2="812" y2="86"/>
         <rect class="svgbox" x="8"   y="26" width="200" height="44"/>
         <text class="svgtext" x="108" y="45" text-anchor="middle">PIN COPY</text>
@@ -364,7 +370,7 @@
         <rect class="svgbox" x="424" y="46" width="200" height="24"/>
         <text class="svgdim"  x="524" y="62" text-anchor="middle">SERVER LOGS &#183; 30 DAYS</text>
         <rect class="svghit" x="632" y="56" width="180" height="14"/>
-        <text class="svgdim"  x="722" y="100" text-anchor="middle">VISITOR DATA &#183; ZERO</text>
+        <text class="svgdim"  x="722" y="100" text-anchor="middle">VIDEO REQUESTS</text>
       </svg>
     </figure>
     <table>
@@ -373,7 +379,7 @@
         <tr><td>Pin images and captions</td><td>Our own machine and Pinterest</td><td class="r">while the pin is live</td></tr>
         <tr><td>Aggregate pin counts</td><td>Our own machine</td><td class="r">24 months</td></tr>
         <tr><td>Host access logs</td><td>Static host</td><td class="r">30 days</td></tr>
-        <tr><td>Anything about a visitor</td><td>&mdash;</td><td class="r">not collected</td></tr>
+        <tr><td>Submitted votes, ideas and questions</td><td>Cloudflare D1</td><td class="r">until removed by the owner</td></tr>
       </tbody>
     </table>
   </div>
@@ -394,8 +400,8 @@
 
 <footer>
   <p>This policy covers <code class="nb">nerdbutcute.com</code> and the Pinterest publishing tool that posts to the Nerd But Cute boards. It does not cover Pinterest itself, which runs under its own policy.</p>
-  <p>Because nothing about a visitor is collected, there is no data of yours to export, correct, or delete on this site.</p>
-  <p class="date">Effective <span class="nb">2026-08-20</span></p>
+  <p>To request removal of a submission, contact the address above with the pin title, approximate date and wording. Include your browser ID if available so we can identify a vote.</p>
+  <p class="date">Effective <span class="nb">2026-12-02</span></p>
 </footer>
 
 </div>

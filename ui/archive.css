@@ -51,3 +51,4 @@ h1,#panelTitle,.shelf h2{font-family:var(--type);font-weight:400;color:var(--foi
 .result .mini-medal{width:54px}
 @media(max-width:700px){.railitem .mini-medal{width:32px}.art.original #mount{width:100%;height:100%}}
 @media print{.art #mount{background:none!important}.art #cover{width:auto!important;height:auto!important;max-height:95vh!important}}
+@media screen{.art.original #mount{position:absolute;inset:0;width:auto;height:auto;display:block}.art.original #cover{position:absolute;inset:0;width:100%;height:100%;max-width:100%;max-height:100%}}

@@ -1,0 +1,6963 @@
+[
+ {
+  "id": "macbook-sleep-switch",
+  "title": "MacBook lid sleep cheat sheet",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "macos",
+   "power",
+   "settings",
+   "clamshell",
+   "pmset",
+   "disablesleep",
+   "sleep",
+   "battery",
+   "laptop",
+   "lid",
+   "closed",
+   "awake",
+   "macbook",
+   "cheat",
+   "sheet",
+   "mac",
+   "tips",
+   "fixes",
+   "choose",
+   "whether",
+   "sleeps",
+   "stays",
+   "closes",
+   "compare",
+   "both",
+   "commands",
+   "side",
+   "by"
+  ],
+  "description": "Choose whether your MacBook sleeps or stays awake when the lid closes. Compare both pmset commands side by side.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/ae81e188d8be8f01f790.png"
+   },
+   {
+    "label": "Grayscale",
+    "src": "library/art/2946b384cd0f2411b2fd.png"
+   },
+   {
+    "label": "Pink",
+    "src": "library/art/1797df31f2df678b4c4c.png"
+   }
+  ],
+  "thumb": "library/thumbs/ae81e188d8be8f01f790.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "enable-macbook-sleep",
+  "title": "Let your MacBook sleep when the lid closes",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "macos",
+   "power",
+   "settings",
+   "pmset",
+   "disablesleep",
+   "battery",
+   "lid",
+   "closing",
+   "sleep",
+   "restore",
+   "clamshell",
+   "let",
+   "macbook",
+   "closes",
+   "mac",
+   "tips",
+   "fixes",
+   "normal",
+   "charger",
+   "check",
+   "system-wide",
+   "override",
+   "account",
+   "external",
+   "displays"
+  ],
+  "description": "Restore normal sleep on battery and charger. Check the system-wide override and account for external displays.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/c64908306d2f46eaca7c.png"
+   },
+   {
+    "label": "Grayscale",
+    "src": "library/art/37e89cc8503b6f1d7f06.png"
+   },
+   {
+    "label": "Pink",
+    "src": "library/art/4473a75bf2825e25a8cb.png"
+   }
+  ],
+  "thumb": "library/thumbs/c64908306d2f46eaca7c.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "disable-macbook-sleep",
+  "title": "Keep your MacBook awake with the lid closed",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "macos",
+   "power",
+   "management",
+   "terminal",
+   "pmset",
+   "disablesleep",
+   "closed",
+   "lid",
+   "prevent",
+   "sleep",
+   "awake",
+   "laptop",
+   "keep",
+   "macbook",
+   "mac",
+   "tips",
+   "fixes",
+   "long-running",
+   "job",
+   "active",
+   "desk",
+   "then",
+   "restore",
+   "lid-close",
+   "before",
+   "putting",
+   "bag"
+  ],
+  "description": "Keep a long-running job active on a desk, then restore lid-close sleep before putting your Mac in a bag.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/d5aae6e1045488c6f406.png"
+   },
+   {
+    "label": "Grayscale",
+    "src": "library/art/fa3edc8f4a73e268c5a9.png"
+   },
+   {
+    "label": "Pink",
+    "src": "library/art/a53cf462de5d643e2f24.png"
+   }
+  ],
+  "thumb": "library/thumbs/d5aae6e1045488c6f406.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "09-thirteen-repos-the-receipts",
+  "title": "13 Git Repos Rewritten: 20.70 GB of History Dropped",
+  "category": "Git Without Fear",
+  "keywords": [
+   "object",
+   "model",
+   "repository",
+   "commit",
+   "history",
+   "blob",
+   "tree",
+   "storage",
+   "git",
+   "13",
+   "repos",
+   "rewritten",
+   "20",
+   "70",
+   "gb",
+   "dropped",
+   "without",
+   "fear",
+   "before",
+   "after",
+   "dot",
+   "sizes",
+   "seven",
+   "biggest",
+   "untracking",
+   "media",
+   "running",
+   "gc",
+   "724",
+   "blobs",
+   "untracked",
+   "not"
+  ],
+  "description": "Before and after dot git sizes for the seven biggest repos after untracking media and running gc. 4,724 blobs untracked, 20.70 GB dropped, and not one file removed from the disk. Part 9 of 12 in How Git Really Stores Things.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/b4c026cdf62d19cc3464.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/297a31cac539d8cee74e.png"
+   }
+  ],
+  "thumb": "library/thumbs/b4c026cdf62d19cc3464.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "05-94-percent-was-media",
+  "title": "94 Percent of My Git History Was Media, Not Code",
+  "category": "Git Without Fear",
+  "keywords": [
+   "object",
+   "model",
+   "repository",
+   "commit",
+   "history",
+   "blob",
+   "tree",
+   "storage",
+   "git",
+   "94",
+   "percent",
+   "was",
+   "media",
+   "not",
+   "code",
+   "without",
+   "fear",
+   "measurement",
+   "across",
+   "349",
+   "repos",
+   "found",
+   "26",
+   "71",
+   "gb",
+   "inside",
+   "against",
+   "58",
+   "actual",
+   "source",
+   "half",
+   "good"
+  ],
+  "description": "A measurement across 349 repos found 26.71 GB of media inside .git against 1.58 GB of actual source code. The half git is good at was the rounding error. Measure before you fix. Part 5 of 12 in How Git Really Stores Things.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/e90e77ce1002b61fbd39.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/20bb22a39f034f6a9dc2.png"
+   }
+  ],
+  "thumb": "library/thumbs/e90e77ce1002b61fbd39.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "vim-folding-04-all-folds",
+  "title": "All Folds at Once · zR, zM, and Fold Levels",
+  "category": "Vim, But Make It Make Sense",
+  "keywords": [
+   "all",
+   "folds",
+   "once",
+   "zr",
+   "zm",
+   "fold",
+   "levels",
+   "vim",
+   "but",
+   "make",
+   "sense",
+   "control",
+   "every",
+   "file",
+   "opens",
+   "closes",
+   "walk",
+   "step",
+   "time",
+   "series",
+   "zoom-out",
+   "view",
+   "navigating",
+   "big",
+   "files",
+   "by",
+   "structure"
+  ],
+  "description": "Control every fold in the file: zR opens all, zM closes all, zm/zr walk fold levels one step at a time. Series 4/6 · the zoom-out view for navigating big files by structure.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/6056dbe8399fdbc2b779.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/5395c0702f97d5a432d9.png"
+   }
+  ],
+  "thumb": "library/thumbs/6056dbe8399fdbc2b779.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "angel-number-adjacent-pairs",
+  "title": "Which angel numbers have adjacent pairs?",
+  "category": "Angel Numbers Decoded",
+  "keywords": [
+   "angel",
+   "numbers",
+   "repeating",
+   "digits",
+   "pattern",
+   "sequences",
+   "numerology",
+   "number",
+   "adjacent",
+   "pairs",
+   "decoded",
+   "distance",
+   "between",
+   "changes"
+  ],
+  "description": "Compare 2233 and 2299 to see how the distance between two digits changes the pattern.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/3431606b13741c9b2969.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/da7cf4353f36b86d67e5.png"
+   }
+  ],
+  "thumb": "library/thumbs/3431606b13741c9b2969.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "angel-number-pattern-map",
+  "title": "A field guide to repeating number patterns",
+  "category": "Angel Numbers Decoded",
+  "keywords": [
+   "angel",
+   "numbers",
+   "repeating",
+   "digits",
+   "pattern",
+   "sequences",
+   "numerology",
+   "number",
+   "map",
+   "decoded",
+   "sort",
+   "four-digit",
+   "repetitions",
+   "alternating",
+   "paired"
+  ],
+  "description": "Sort four-digit sequences into repetitions, alternating digits and paired numbers.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/25d54b06dad01d10d437.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/562a49e38ce9532bd66b.png"
+   }
+  ],
+  "thumb": "library/thumbs/25d54b06dad01d10d437.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "angel-number-zero-rule",
+  "title": "Why zero counts in an angel number",
+  "category": "Angel Numbers Decoded",
+  "keywords": [
+   "angel",
+   "numbers",
+   "repeating",
+   "digits",
+   "pattern",
+   "sequences",
+   "numerology",
+   "number",
+   "zero",
+   "rule",
+   "decoded",
+   "difference",
+   "between",
+   "without",
+   "dropping",
+   "leading"
+  ],
+  "description": "Follow the difference between 0011, 0101 and 1010 without dropping a leading zero.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/89cfea4de940e5f4c33e.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/0cd470f77def070f1711.png"
+   }
+  ],
+  "thumb": "library/thumbs/89cfea4de940e5f4c33e.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "backslash-underscore-swap",
+  "title": "Swap backslash and underscore",
+  "category": "Keyboard Sorcery",
+  "keywords": [
+   "custom",
+   "keyboard",
+   "macos",
+   "shortcut",
+   "key",
+   "binding",
+   "remap",
+   "karabiner",
+   "elements",
+   "backslash",
+   "underscore",
+   "swap",
+   "sorcery",
+   "frequently",
+   "used",
+   "symbols",
+   "positions",
+   "suit",
+   "typing"
+  ],
+  "description": "Map two frequently used symbols to the positions that suit your typing.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/232cd101825784ab75bb.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/86f6d76a4593ac853d2e.png"
+   }
+  ],
+  "thumb": "library/thumbs/232cd101825784ab75bb.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "backup-dashboard-keyboard-shortcuts",
+  "title": "Backup Dashboard Keyboard Shortcuts · Drive It Without a Mouse",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "backup",
+   "dashboard",
+   "keyboard",
+   "shortcuts",
+   "drive",
+   "without",
+   "mouse",
+   "rclone",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "jump",
+   "between",
+   "jobs",
+   "trigger",
+   "syncs",
+   "check",
+   "statuses",
+   "touching",
+   "full",
+   "shortcut",
+   "map",
+   "pin",
+   "tape",
+   "up",
+   "until",
+   "hands",
+   "know"
+  ],
+  "description": "Keyboard shortcuts for the backup dashboard: jump between jobs, trigger syncs, and check statuses without touching the mouse. The full shortcut map on one pin · tape it up until your hands know it.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/5899c6bd5fe1f74f64ba.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/24948167b2974b0a346b.png"
+   }
+  ],
+  "thumb": "library/thumbs/5899c6bd5fe1f74f64ba.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "backup-dashboard-quick-start",
+  "title": "Backup Dashboard Quick Start · Up and Running Fast",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "backup",
+   "dashboard",
+   "quick",
+   "start",
+   "up",
+   "running",
+   "fast",
+   "rclone",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "first-run",
+   "steps",
+   "get",
+   "every",
+   "job",
+   "reporting",
+   "screen",
+   "add",
+   "sources",
+   "set",
+   "schedules",
+   "watch",
+   "status",
+   "lights",
+   "go",
+   "green",
+   "zero",
+   "monitored",
+   "backups",
+   "minutes"
+  ],
+  "description": "Backup dashboard quick start: the first-run steps to get every backup job reporting to one screen · add sources, set schedules, watch the status lights go green. From zero to monitored backups in minutes.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/01c341ee504f51e3f2f5.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/85c86750f95b8373b5ab.png"
+   }
+  ],
+  "thumb": "library/thumbs/01c341ee504f51e3f2f5.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "backup-dashboard-tips-tricks",
+  "title": "Backup Dashboard Tips & Tricks · Power Moves",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "backup",
+   "dashboard",
+   "tips",
+   "tricks",
+   "power",
+   "moves",
+   "rclone",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "non-obvious",
+   "smart",
+   "scheduling",
+   "dodge",
+   "bandwidth",
+   "crunches",
+   "status",
+   "filters",
+   "settings",
+   "catch",
+   "silent",
+   "failures",
+   "before",
+   "they",
+   "cost",
+   "data"
+  ],
+  "description": "Backup dashboard power tips: the non-obvious tricks · smart scheduling to dodge bandwidth crunches, status filters, and the settings that catch silent backup failures before they cost you data.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/6d8b48d4313d3beca621.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/c2bb9d931b89025fff54.png"
+   }
+  ],
+  "thumb": "library/thumbs/6d8b48d4313d3beca621.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "tmux-empire-noc",
+  "title": "Build a tmux NOC · Every Project on One Screen",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "build",
+   "tmux",
+   "noc",
+   "every",
+   "project",
+   "screen",
+   "terminal",
+   "shortcuts",
+   "turn",
+   "into",
+   "network",
+   "operations",
+   "center",
+   "named",
+   "sessions",
+   "per",
+   "status",
+   "bar",
+   "reports",
+   "everything",
+   "layout",
+   "shows",
+   "whole",
+   "empire",
+   "glance",
+   "blueprint",
+   "pin",
+   "mission",
+   "control"
+  ],
+  "description": "Turn tmux into a network operations center: named sessions per project, a status bar that reports everything, and a layout that shows your whole empire at a glance. The blueprint pin for terminal mission control.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/7e0af5835697c6ca2e7b.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/abcfbcff6525dca72f27.png"
+   }
+  ],
+  "thumb": "library/thumbs/7e0af5835697c6ca2e7b.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "one-handed-page-keys-code",
+  "title": "Build one-handed Page Up and Page Down shortcuts",
+  "category": "Keyboard Sorcery",
+  "keywords": [
+   "keyboard",
+   "paging",
+   "scroll",
+   "code",
+   "accessibility",
+   "build",
+   "one-handed",
+   "page",
+   "up",
+   "down",
+   "shortcuts",
+   "handed",
+   "keys",
+   "sorcery",
+   "read",
+   "mapping",
+   "shortcut"
+  ],
+  "description": "Read the keyboard mapping behind a one-handed paging shortcut.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/67a3d5eff5fd98771c75.png"
+   },
+   {
+    "label": "Grayscale",
+    "src": "library/art/e67d36501e941061a615.png"
+   },
+   {
+    "label": "Pink",
+    "src": "library/art/2cd66174f7600059d9a1.png"
+   }
+  ],
+  "thumb": "library/thumbs/67a3d5eff5fd98771c75.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "capslock-hyper",
+  "title": "Turn Caps Lock into a Hyper key",
+  "category": "Keyboard Sorcery",
+  "keywords": [
+   "custom",
+   "keyboard",
+   "macos",
+   "shortcut",
+   "key",
+   "binding",
+   "remap",
+   "karabiner",
+   "elements",
+   "capslock",
+   "hyper",
+   "sorcery",
+   "combine",
+   "modifier",
+   "keys",
+   "physical",
+   "shortcuts"
+  ],
+  "description": "Combine modifier keys into one physical key for custom shortcuts.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/29025892a5c143ec6d87.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/636b3b2821922340eee3.png"
+   }
+  ],
+  "thumb": "library/thumbs/29025892a5c143ec6d87.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "pin-02",
+  "title": "Choose a tool for Redragon button remapping",
+  "category": "Dev Desk & Gear",
+  "keywords": [
+   "karabiner",
+   "mouse",
+   "gaming",
+   "button",
+   "remap",
+   "shortcuts",
+   "choose",
+   "tool",
+   "redragon",
+   "remapping",
+   "dev",
+   "desk",
+   "gear"
+  ],
+  "description": "Choose a tool for Redragon button remapping.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/e896f187043834be09f4.png"
+   }
+  ],
+  "thumb": "library/thumbs/e896f187043834be09f4.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "chrome-abort-trap-6",
+  "title": "Chrome crashes at launch with Abort trap 6",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "macos",
+   "troubleshooting",
+   "diagnostics",
+   "crash",
+   "fix",
+   "chrome",
+   "abort",
+   "trap",
+   "mac",
+   "tips",
+   "fixes",
+   "trace",
+   "scripted",
+   "launch",
+   "failure",
+   "report"
+  ],
+  "description": "Trace a scripted launch failure through the Mac crash report.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/f753756103dee6a6d2f4.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/2ef3e8362525a77805fb.png"
+   }
+  ],
+  "thumb": "library/thumbs/f753756103dee6a6d2f4.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "chrome-abort-trap-6-launch",
+  "title": "When Chrome never reaches its first window",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "macos",
+   "troubleshooting",
+   "diagnostics",
+   "crash",
+   "fix",
+   "chrome",
+   "abort",
+   "trap",
+   "launch",
+   "mac",
+   "tips",
+   "fixes",
+   "scripted",
+   "successful",
+   "manual",
+   "isolate",
+   "launcher"
+  ],
+  "description": "Compare a scripted crash with a successful manual launch to isolate the launcher.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/d543b73230ad4b274410.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/70b70be03fc62e4fe1c1.png"
+   }
+  ],
+  "thumb": "library/thumbs/d543b73230ad4b274410.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "chrome-hover-typing-crash-fix",
+  "title": "When Hover Typing crashes Chrome",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "macos",
+   "troubleshooting",
+   "diagnostics",
+   "crash",
+   "fix",
+   "chrome",
+   "hover",
+   "typing",
+   "mac",
+   "tips",
+   "fixes",
+   "recognize",
+   "accessibility",
+   "signature",
+   "report"
+  ],
+  "description": "Recognize the macOS accessibility crash signature in the Chrome report.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/3a6a4f3af7fdd969e244.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/905b26a5ccfc35200313.png"
+   }
+  ],
+  "thumb": "library/thumbs/3a6a4f3af7fdd969e244.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "chrome-keeps-crashing-mac",
+  "title": "Diagnose a Chrome accessibility crash",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "macos",
+   "troubleshooting",
+   "diagnostics",
+   "crash",
+   "fix",
+   "chrome",
+   "keeps",
+   "crashing",
+   "mac",
+   "tips",
+   "fixes",
+   "evidence",
+   "closes",
+   "during",
+   "ordinary",
+   "typing"
+  ],
+  "description": "Follow the crash evidence when Chrome closes during ordinary typing.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/0aa9038c27fdd7e112d5.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/c174124c594c007ae038.png"
+   }
+  ],
+  "thumb": "library/thumbs/0aa9038c27fdd7e112d5.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "chrome-keeps-crashing-mac-again",
+  "title": "Chrome Keeps Crashing on Mac? Blame Zoom",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "macos",
+   "troubleshooting",
+   "diagnostics",
+   "crash",
+   "fix",
+   "chrome",
+   "keeps",
+   "crashing",
+   "mac",
+   "blame",
+   "zoom",
+   "tips",
+   "fixes",
+   "identify",
+   "interacts",
+   "accessibility",
+   "layer"
+  ],
+  "description": "Identify how macOS Zoom interacts with Chrome's accessibility layer.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/88da514d216b8d88c2a0.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/080c56bde92f8a80afcd.png"
+   }
+  ],
+  "thumb": "library/thumbs/88da514d216b8d88c2a0.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "a1-overview",
+  "title": "Claude AI Usage Limits Explained · The Two Counters That Control Everything",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "claude",
+   "ai",
+   "usage",
+   "limits",
+   "explained",
+   "two",
+   "counters",
+   "control",
+   "everything",
+   "tools",
+   "tips",
+   "diagram",
+   "5-hour",
+   "session",
+   "window",
+   "7-day",
+   "weekly",
+   "cap",
+   "run",
+   "same",
+   "time",
+   "they",
+   "don",
+   "move",
+   "together",
+   "understand",
+   "both",
+   "before",
+   "hit",
+   "wall",
+   "mid-project",
+   "part"
+  ],
+  "description": "Claude AI usage limits explained in one diagram: the 5-hour session window and the 7-day weekly cap run at the same time, and they don't move together. Understand both counters before you hit a wall mid-project. Part 1 of 5.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/0bca3b4891ef4dc1550d.png"
+   }
+  ],
+  "thumb": "library/thumbs/0bca3b4891ef4dc1550d.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "claude-v2-colorful-a1-overview",
+  "title": "Claude AI Usage Limits Explained · The Two Counters That Control Everything",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "claude",
+   "ai",
+   "usage",
+   "limits",
+   "explained",
+   "two",
+   "counters",
+   "control",
+   "everything",
+   "tools",
+   "tips",
+   "diagram",
+   "5-hour",
+   "session",
+   "window",
+   "7-day",
+   "weekly",
+   "cap",
+   "run",
+   "same",
+   "time",
+   "they",
+   "don",
+   "move",
+   "together",
+   "understand",
+   "both",
+   "before",
+   "hit",
+   "wall",
+   "mid-project",
+   "part"
+  ],
+  "description": "Claude AI usage limits explained in one diagram: the 5-hour session window and the 7-day weekly cap run at the same time, and they don't move together. Understand both counters before you hit a wall mid-project. Part 1 of 5.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/8d4ee15e2f2fe9b5ed70.png"
+   }
+  ],
+  "thumb": "library/thumbs/8d4ee15e2f2fe9b5ed70.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "claude-tmux-exit-copy-mode",
+  "title": "Claude Code + tmux: Escape Copy Mode Without Losing Your Session",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "claude",
+   "code",
+   "tmux",
+   "escape",
+   "copy",
+   "mode",
+   "without",
+   "losing",
+   "session",
+   "terminal",
+   "shortcuts",
+   "stuck",
+   "while",
+   "running",
+   "here",
+   "exit",
+   "cleanly",
+   "killing",
+   "scrollback",
+   "plus",
+   "keybinding",
+   "makes",
+   "painless",
+   "ai",
+   "agent",
+   "owns"
+  ],
+  "description": "Stuck in tmux copy mode while Claude Code is running? Here's how to exit cleanly without killing scrollback or your session · plus the keybinding that makes copy mode painless when an AI agent owns your terminal.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/1ab1fdf5b0a1108e25ff.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/7a3191c2b771a71c50e4.png"
+   }
+  ],
+  "thumb": "library/thumbs/1ab1fdf5b0a1108e25ff.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "claude-tmux-click-selection-fix",
+  "title": "Claude Code in tmux: Fix Broken Click Selection",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "claude",
+   "code",
+   "tmux",
+   "fix",
+   "broken",
+   "click",
+   "selection",
+   "terminal",
+   "shortcuts",
+   "inside",
+   "breaking",
+   "mouse",
+   "untangles",
+   "mode",
+   "handling",
+   "so",
+   "text",
+   "works",
+   "again",
+   "exact",
+   "config",
+   "lines",
+   "pin",
+   "done"
+  ],
+  "description": "Claude Code inside tmux breaking your mouse selection? This fix untangles tmux mouse mode from Claude Code's click handling so text selection works again. The exact config lines, one pin, done.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/a208c04297cb92f113f0.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/343efa6879f6a9c8b532.png"
+   }
+  ],
+  "thumb": "library/thumbs/a208c04297cb92f113f0.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "claude-tmux-pageup-fix",
+  "title": "Claude Code in tmux: Fix Page-Up Scrolling",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "claude",
+   "code",
+   "tmux",
+   "fix",
+   "page-up",
+   "scrolling",
+   "terminal",
+   "shortcuts",
+   "doing",
+   "nothing",
+   "under",
+   "small",
+   "config",
+   "change",
+   "restores",
+   "scrollback",
+   "paging",
+   "without",
+   "breaking",
+   "own",
+   "keybindings",
+   "copy",
+   "lines",
+   "reload",
+   "works"
+  ],
+  "description": "Page-Up doing nothing in Claude Code under tmux? The fix is a small tmux config change that restores scrollback paging without breaking Claude's own keybindings. Copy the lines, reload tmux, scrolling works.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/3aa5d160be1060278fbf.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/81b28edd4552c067f095.png"
+   }
+  ],
+  "thumb": "library/thumbs/3aa5d160be1060278fbf.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "pin4-myths",
+  "title": "Claude Limits: Myths vs. Reality",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "claude",
+   "limits",
+   "myths",
+   "vs",
+   "reality",
+   "ai",
+   "tools",
+   "tips",
+   "new",
+   "chats",
+   "model",
+   "switches",
+   "short",
+   "prompts",
+   "ones",
+   "actually",
+   "spend",
+   "budget",
+   "quick",
+   "visual",
+   "fact-check",
+   "saves",
+   "real",
+   "usage",
+   "work"
+  ],
+  "description": "Myths vs. reality for Claude AI limits: new chats, model switches, short prompts · which ones actually spend your budget? A quick visual fact-check that saves real usage for real work.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/ed31c6bad3a7e1be4f72.png"
+   }
+  ],
+  "thumb": "library/thumbs/ed31c6bad3a7e1be4f72.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "a4-myths",
+  "title": "Claude Usage Limit Myths · What Actually Counts Against You",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "claude",
+   "usage",
+   "limit",
+   "myths",
+   "actually",
+   "counts",
+   "against",
+   "ai",
+   "tools",
+   "tips",
+   "busted",
+   "does",
+   "new",
+   "chat",
+   "reset",
+   "do",
+   "short",
+   "messages",
+   "cost",
+   "less",
+   "diagram",
+   "separates",
+   "moves",
+   "counters",
+   "folklore",
+   "so",
+   "stop",
+   "wasting",
+   "budget",
+   "superstition",
+   "part"
+  ],
+  "description": "Claude AI limit myths busted: does a new chat reset your limit? Do short messages cost less? This diagram separates what actually moves the usage counters from the folklore, so you stop wasting budget on superstition. Part 4 of 5.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/29bf77e4ce1da3ac6b0c.png"
+   }
+  ],
+  "thumb": "library/thumbs/29bf77e4ce1da3ac6b0c.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "a2-fivehour",
+  "title": "Claude's 5-Hour Session Window · How It Actually Resets",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "claude",
+   "5-hour",
+   "session",
+   "window",
+   "actually",
+   "resets",
+   "ai",
+   "tools",
+   "tips",
+   "limit",
+   "demystified",
+   "starts",
+   "counts",
+   "against",
+   "fully",
+   "stop",
+   "guessing",
+   "cut",
+   "off",
+   "short-fuse",
+   "counter",
+   "works",
+   "differently",
+   "than",
+   "most",
+   "people",
+   "think",
+   "part"
+  ],
+  "description": "Claude AI 5-hour limit demystified: when the session window starts, what counts against it, and when it fully resets. Stop guessing why Claude cut you off · the short-fuse counter works differently than most people think. Part 2 of 5.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/bd5446cd211f2743e160.png"
+   }
+  ],
+  "thumb": "library/thumbs/bd5446cd211f2743e160.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "pin3-weeklycap",
+  "title": "Claude's 7-Day Budget · Visual Breakdown",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "claude",
+   "7-day",
+   "budget",
+   "visual",
+   "breakdown",
+   "ai",
+   "tools",
+   "tips",
+   "weekly",
+   "cap",
+   "unlike",
+   "session",
+   "window",
+   "drains",
+   "slowly",
+   "never",
+   "fully",
+   "resets",
+   "mid-week",
+   "heavy",
+   "day",
+   "can",
+   "shadow",
+   "whole",
+   "week",
+   "here",
+   "see",
+   "coming"
+  ],
+  "description": "Visual breakdown of Claude's weekly cap: unlike the session window, the 7-day budget drains slowly and never fully resets mid-week. One heavy day can shadow your whole week · here's how to see it coming.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/e4ef36a822f625d40180.png"
+   }
+  ],
+  "thumb": "library/thumbs/e4ef36a822f625d40180.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "a3-weeklycap",
+  "title": "Claude's Weekly Cap · Cheat Sheet",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "claude",
+   "weekly",
+   "cap",
+   "cheat",
+   "sheet",
+   "ai",
+   "tools",
+   "tips",
+   "7-day",
+   "budget",
+   "drains",
+   "shared",
+   "across",
+   "code",
+   "cowork",
+   "pace",
+   "heavy",
+   "days",
+   "so",
+   "friday-you",
+   "still",
+   "has",
+   "left",
+   "limits",
+   "series"
+  ],
+  "description": "Claude AI weekly cap cheat sheet: how the 7-day budget drains, why it's shared across Claude.ai, Claude Code, and Cowork, and how to pace heavy AI days so Friday-you still has budget left. Claude limits series 3/5.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/f61c42632e7b16a285a2.png"
+   }
+  ],
+  "thumb": "library/thumbs/f61c42632e7b16a285a2.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "claude-v2-colorful-a3-weeklycap",
+  "title": "Claude's Weekly Cap · Cheat Sheet",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "claude",
+   "weekly",
+   "cap",
+   "cheat",
+   "sheet",
+   "ai",
+   "tools",
+   "tips",
+   "7-day",
+   "budget",
+   "drains",
+   "shared",
+   "across",
+   "code",
+   "cowork",
+   "pace",
+   "heavy",
+   "days",
+   "so",
+   "friday-you",
+   "still",
+   "has",
+   "left",
+   "limits",
+   "series"
+  ],
+  "description": "Claude AI weekly cap cheat sheet: how the 7-day budget drains, why it's shared across Claude.ai, Claude Code, and Cowork, and how to pace heavy AI days so Friday-you still has budget left. Claude limits series 3/5.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/540de2b314d68a2e0c3a.png"
+   }
+  ],
+  "thumb": "library/thumbs/540de2b314d68a2e0c3a.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "cloudflare-vs-hostinger",
+  "title": "Cloudflare and Hostinger · what each service does",
+  "category": "Web Hosting & Security",
+  "keywords": [
+   "web",
+   "hosting",
+   "dns",
+   "origin",
+   "domain",
+   "server",
+   "cdn",
+   "cloudflare",
+   "hostinger",
+   "each",
+   "service",
+   "does",
+   "vs",
+   "security",
+   "trace",
+   "website",
+   "request",
+   "layers"
+  ],
+  "description": "Trace a website request through the domain, DNS and hosting layers.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/0666d9a6ef67f6351a1d.png"
+   },
+   {
+    "label": "Goldman",
+    "src": "library/art/948b7d3b6cac2a8560c8.png"
+   },
+   {
+    "label": "Grayscale",
+    "src": "library/art/91029fc4649206c370c5.png"
+   },
+   {
+    "label": "Orbitron",
+    "src": "library/art/919672e4cc46afeec620.png"
+   },
+   {
+    "label": "Pink",
+    "src": "library/art/ec74b92ba95bae70f076.png"
+   },
+   {
+    "label": "Typewriter",
+    "src": "library/art/4a26b5eb7d9c34f9b19e.png"
+   }
+  ],
+  "thumb": "library/thumbs/0666d9a6ef67f6351a1d.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "codexr-resume-rainbow-pin",
+  "title": "codex resume · Pick Up Your AI Coding Session Where You Left Off",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "codex",
+   "resume",
+   "pick",
+   "up",
+   "ai",
+   "coding",
+   "session",
+   "where",
+   "left",
+   "off",
+   "tools",
+   "claude",
+   "tips",
+   "command",
+   "reopens",
+   "last",
+   "full",
+   "context",
+   "no",
+   "re-explaining",
+   "task",
+   "pin",
+   "shows",
+   "workflow",
+   "plus",
+   "rainbow-console",
+   "alias",
+   "makes",
+   "whole",
+   "thing",
+   "keystroke"
+  ],
+  "description": "The codex resume command reopens your last AI coding session with full context · no re-explaining the task. This pin shows the resume workflow plus a rainbow-console alias that makes the whole thing one keystroke.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/e17275b37365816dd349.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/0c9a79fc555f0d33024f.png"
+   }
+  ],
+  "thumb": "library/thumbs/e17275b37365816dd349.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "symlink-rainbow",
+  "title": "Connect a link to a target with ln -s",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "filesystem",
+   "symbolic",
+   "symlink",
+   "alias",
+   "linux",
+   "macos",
+   "terminal",
+   "connect",
+   "link",
+   "target",
+   "ln",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "argument",
+   "names",
+   "existing",
+   "appears"
+  ],
+  "description": "See which argument names the existing target and where the new link appears.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/9e8b8ed96ab8188273c7.png"
+   },
+   {
+    "label": "Grayscale",
+    "src": "library/art/0194e6cb7c825f2a9237.png"
+   },
+   {
+    "label": "Pink",
+    "src": "library/art/1901c5e397cc8dea09ff.png"
+   }
+  ],
+  "thumb": "library/thumbs/9e8b8ed96ab8188273c7.webp",
+  "video": null,
+  "videoStatus": "recorded"
+ },
+ {
+  "id": "pbcopy-copy-file-to-clipboard",
+  "title": "Copy a file to the Mac clipboard with pbcopy",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "terminal",
+   "shell",
+   "pipe",
+   "redirection",
+   "clipboard",
+   "paste",
+   "macos",
+   "copy",
+   "file",
+   "mac",
+   "pbcopy",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "redirect",
+   "text",
+   "contents",
+   "another"
+  ],
+  "description": "Redirect a text file into pbcopy so you can paste its contents into another app.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/bb1ce42d4d479e01e53a.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/7e9168ec01dd4045d8d4.png"
+   }
+  ],
+  "thumb": "library/thumbs/bb1ce42d4d479e01e53a.webp",
+  "video": null,
+  "videoStatus": "recorded"
+ },
+ {
+  "id": "vim-folding-02-create",
+  "title": "Creating Vim Folds · zf and the Motions It Takes",
+  "category": "Vim, But Make It Make Sense",
+  "keywords": [
+   "creating",
+   "vim",
+   "folds",
+   "zf",
+   "motions",
+   "takes",
+   "but",
+   "make",
+   "sense",
+   "create",
+   "precisely",
+   "plus",
+   "any",
+   "motion",
+   "zfap",
+   "paragraph",
+   "next",
+   "block",
+   "zfgg",
+   "top",
+   "series",
+   "shows",
+   "fold",
+   "creation",
+   "composes",
+   "everything",
+   "already",
+   "taught"
+  ],
+  "description": "Create vim folds precisely: zf plus any motion · zfap folds a paragraph, zf} to the next block, zfgg to the top. Series 2/6 shows how fold creation composes with everything vim already taught you.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/049f33c00c9d2ff81c62.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/99a88cc5ed868b5fc534.png"
+   }
+  ],
+  "thumb": "library/thumbs/049f33c00c9d2ff81c62.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "ctrl-k-delete-to-end",
+  "title": "Ctrl+K · Delete to End of Line, the Twin Move",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "terminal",
+   "shell",
+   "bash",
+   "zsh",
+   "command",
+   "line",
+   "editing",
+   "keyboard",
+   "ctrl+k",
+   "delete",
+   "end",
+   "twin",
+   "move",
+   "commands",
+   "shortcuts",
+   "cuts",
+   "cursor",
+   "mirror",
+   "ctrl+u",
+   "together",
+   "they",
+   "make",
+   "any",
+   "editable",
+   "two",
+   "keystrokes",
+   "no",
+   "arrow-key",
+   "crawling",
+   "works",
+   "most",
+   "repls"
+  ],
+  "description": "Ctrl+K cuts from your cursor to the end of the terminal line · the mirror twin of Ctrl+U. Together they make any command line editable in two keystrokes, no arrow-key crawling. Works in bash, zsh, and most REPLs. Pin 2 of 2.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/74eeb22a951ba41d2d72.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/fb39a77f9797d0f5630a.png"
+   }
+  ],
+  "thumb": "library/thumbs/74eeb22a951ba41d2d72.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "ctrl-u-delete-to-prompt",
+  "title": "Ctrl+U · Delete Back to the Prompt in One Keystroke",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "terminal",
+   "shell",
+   "bash",
+   "zsh",
+   "command",
+   "line",
+   "editing",
+   "keyboard",
+   "ctrl+u",
+   "delete",
+   "back",
+   "prompt",
+   "keystroke",
+   "commands",
+   "shortcuts",
+   "deletes",
+   "everything",
+   "left",
+   "cursor",
+   "bad",
+   "gone",
+   "cut",
+   "not",
+   "ctrl+y",
+   "pastes",
+   "line-editing",
+   "move",
+   "ll",
+   "use",
+   "fifty",
+   "times",
+   "day"
+  ],
+  "description": "Ctrl+U deletes everything left of your cursor at the terminal prompt · one keystroke and the bad command is gone. It's a cut, not a delete: Ctrl+Y pastes it back. The bash/zsh line-editing move you'll use fifty times a day. Pin 1 of 2.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/125b1fb6a60e03bc3ce9.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/b0397acd4eb32a0f1ddc.png"
+   }
+  ],
+  "thumb": "library/thumbs/125b1fb6a60e03bc3ce9.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "dan-martell-cheat-sheet",
+  "title": "The 92 percent rule for automation",
+  "category": "Business Systems",
+  "keywords": [
+   "dan",
+   "martell",
+   "cheat",
+   "sheet",
+   "system",
+   "business",
+   "systems",
+   "stages",
+   "launch",
+   "human",
+   "judgment",
+   "belongs"
+  ],
+  "description": "Map the stages of a business launch and where human judgment belongs.",
+  "images": [
+   {
+    "label": "Alternate",
+    "src": "library/art/06191ce963a12061827f.png"
+   }
+  ],
+  "thumb": "library/thumbs/06191ce963a12061827f.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "defunct-cant-kill-it",
+  "title": "Why a zombie process ignores kill",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "defunct",
+   "cant",
+   "kill",
+   "processes",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "parent",
+   "process",
+   "responsible",
+   "collecting",
+   "child",
+   "exit",
+   "status"
+  ],
+  "description": "Find the parent process responsible for collecting the child's exit status.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/6a3b6b885f233f69704d.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/f3ca49cbde7001df3cd1.png"
+   }
+  ],
+  "thumb": "library/thumbs/6a3b6b885f233f69704d.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "defunct-memory-myth",
+  "title": "Is that zombie really using 10 GB?",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "defunct",
+   "memory",
+   "myth",
+   "processes",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "read",
+   "process",
+   "tree",
+   "distinguish",
+   "held",
+   "live",
+   "children"
+  ],
+  "description": "Read a process tree and distinguish a defunct row from the memory held by live children.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/05edd6c76f4e2bf9f592.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/a669ca75d6ca21301b05.png"
+   }
+  ],
+  "thumb": "library/thumbs/05edd6c76f4e2bf9f592.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "defunct-what-it-means",
+  "title": "What a defunct process means",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "defunct",
+   "means",
+   "processes",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "recognize",
+   "zombie",
+   "output",
+   "lifecycle",
+   "produced"
+  ],
+  "description": "Recognize a zombie row in ps output and follow the lifecycle that produced it.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/06c422af0ac96814fb77.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/6c5f2245580a20f73ced.png"
+   }
+  ],
+  "thumb": "library/thumbs/06c422af0ac96814fb77.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "alfred-clipboard-delete",
+  "title": "Delete From Alfred's Clipboard History",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "delete",
+   "alfred",
+   "clipboard",
+   "history",
+   "mac",
+   "tips",
+   "fixes",
+   "selected",
+   "entry",
+   "remove",
+   "saved"
+  ],
+  "description": "Find the selected clipboard entry and remove it from Alfred's saved history.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/e041bf54f9a0f154a30f.png"
+   },
+   {
+    "label": "Grayscale",
+    "src": "library/art/6e6db796e4a35b74edd7.png"
+   },
+   {
+    "label": "Pink",
+    "src": "library/art/7800d19f8a705b0e36f0.png"
+   }
+  ],
+  "thumb": "library/thumbs/e041bf54f9a0f154a30f.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "06-deleting-frees-nothing",
+  "title": "Deleting a File in Git Frees Zero Disk Space",
+  "category": "Git Without Fear",
+  "keywords": [
+   "object",
+   "model",
+   "repository",
+   "commit",
+   "history",
+   "blob",
+   "tree",
+   "storage",
+   "git",
+   "deleting",
+   "file",
+   "frees",
+   "zero",
+   "disk",
+   "space",
+   "without",
+   "fear",
+   "delete",
+   "only",
+   "records",
+   "gone",
+   "stays",
+   "reachable",
+   "every",
+   "earlier",
+   "so",
+   "working",
+   "folder",
+   "shrinks",
+   "keeps",
+   "growing",
+   "chart"
+  ],
+  "description": "A delete commit only records that a file is gone. The blob stays reachable from every earlier commit, so your working folder shrinks and .git keeps growing. This chart tracks both across four commits. Part 6 of 12 in How Git Really Stores Things.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/e9f40bf6a187bc4704e3.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/b5b0f7b8c9bed79f8d04.png"
+   }
+  ],
+  "thumb": "library/thumbs/e9f40bf6a187bc4704e3.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "transcriber-keyboard-shortcuts",
+  "title": "Dictation Keyboard Shortcuts · Hands-Free, Almost",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "dictation",
+   "keyboard",
+   "shortcuts",
+   "hands-free",
+   "almost",
+   "transcriber",
+   "local",
+   "ai",
+   "tools",
+   "claude",
+   "tips",
+   "drive",
+   "start",
+   "stop",
+   "cancel",
+   "re-dictate",
+   "without",
+   "touching",
+   "mouse",
+   "card",
+   "make",
+   "voice",
+   "typing",
+   "part",
+   "muscle",
+   "memory"
+  ],
+  "description": "The keyboard shortcuts that drive local dictation: start, stop, cancel, and re-dictate without touching the mouse. One card to make voice typing part of your muscle memory.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/949901423deaf41bca66.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/4c3c844202e9791f1342.png"
+   }
+  ],
+  "thumb": "library/thumbs/949901423deaf41bca66.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "pin-05",
+  "title": "Disable the middle mouse button",
+  "category": "Dev Desk & Gear",
+  "keywords": [
+   "karabiner",
+   "mouse",
+   "gaming",
+   "button",
+   "remap",
+   "shortcuts",
+   "disable",
+   "middle",
+   "redragon",
+   "dev",
+   "desk",
+   "gear"
+  ],
+  "description": "Disable the middle mouse button.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/3736e11a95859025e424.png"
+   }
+  ],
+  "thumb": "library/thumbs/3736e11a95859025e424.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "pinterest-audio-from-mov-pin",
+  "title": "Extract Audio From .mov Files · One ffmpeg Command",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "extract",
+   "audio",
+   "mov",
+   "files",
+   "ffmpeg",
+   "command",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "pull",
+   "out",
+   "any",
+   "screen",
+   "recording",
+   "single",
+   "no",
+   "re-encoding",
+   "quality",
+   "loss",
+   "done",
+   "seconds",
+   "exact",
+   "syntax",
+   "pin",
+   "ready",
+   "next",
+   "voiceover",
+   "transcript",
+   "job"
+  ],
+  "description": "Pull the audio out of any .mov screen recording with a single ffmpeg command · no re-encoding, no quality loss, done in seconds. The exact syntax on one pin, ready for your next voiceover or transcript job.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/d2f7e0d31ae0440faf35.png"
+   }
+  ],
+  "thumb": "library/thumbs/d2f7e0d31ae0440faf35.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "mouse-mode-keys-all",
+  "title": "F8 mouse mode · full keyboard map",
+  "category": "Keyboard Sorcery",
+  "keywords": [
+   "f8",
+   "mouse",
+   "keys",
+   "accessibility",
+   "pointing",
+   "keyboard",
+   "mode",
+   "full",
+   "map",
+   "all",
+   "sorcery",
+   "movement",
+   "click",
+   "navigation"
+  ],
+  "description": "Find the movement, click and navigation keys on one keyboard map.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/01e26bfcacd5d0d15f1c.png"
+   },
+   {
+    "label": "Grayscale",
+    "src": "library/art/83978b98666621ee276e.png"
+   },
+   {
+    "label": "Pink",
+    "src": "library/art/7906bafaf7f534837f35.png"
+   }
+  ],
+  "thumb": "library/thumbs/01e26bfcacd5d0d15f1c.webp",
+  "video": null,
+  "videoStatus": "recorded"
+ },
+ {
+  "id": "mouse-mode-keys-2",
+  "title": "F8 mouse mode · more pointer shortcuts",
+  "category": "Keyboard Sorcery",
+  "keywords": [
+   "f8",
+   "mouse",
+   "keys",
+   "accessibility",
+   "pointing",
+   "keyboard",
+   "mode",
+   "more",
+   "pointer",
+   "shortcuts",
+   "sorcery",
+   "second",
+   "alongside",
+   "basic",
+   "movement",
+   "guide"
+  ],
+  "description": "Use the second key map alongside the basic F8 movement guide.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/9a6cf137e70b4cad9b71.png"
+   },
+   {
+    "label": "Grayscale",
+    "src": "library/art/078910fa48a9594d1b24.png"
+   },
+   {
+    "label": "Pink",
+    "src": "library/art/6573a2030e5b3cb5a455.png"
+   }
+  ],
+  "thumb": "library/thumbs/9a6cf137e70b4cad9b71.webp",
+  "video": null,
+  "videoStatus": "recorded"
+ },
+ {
+  "id": "mouse-mode-keys",
+  "title": "F8 mouse mode · pointer controls",
+  "category": "Keyboard Sorcery",
+  "keywords": [
+   "f8",
+   "mouse",
+   "keys",
+   "accessibility",
+   "tracking",
+   "keyboard",
+   "mode",
+   "pointer",
+   "controls",
+   "sorcery",
+   "arrow",
+   "steer",
+   "switching"
+  ],
+  "description": "Use arrow keys to steer the pointer after switching into mouse mode.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/f21788ff29f5fb9ba54c.png"
+   },
+   {
+    "label": "Grayscale",
+    "src": "library/art/860166378e72dcde79f6.png"
+   },
+   {
+    "label": "Pink",
+    "src": "library/art/c280eefd542c9da08a09.png"
+   }
+  ],
+  "thumb": "library/thumbs/f21788ff29f5fb9ba54c.webp",
+  "video": null,
+  "videoStatus": "recorded"
+ },
+ {
+  "id": "preview-sidecar-crash-fix",
+  "title": "Fix the Preview Sidecar Crash · Step by Step",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "fix",
+   "preview",
+   "sidecar",
+   "crash",
+   "step",
+   "by",
+   "redo",
+   "mac",
+   "tips",
+   "fixes",
+   "step-by-step",
+   "macos",
+   "locate",
+   "stale",
+   "metadata",
+   "clear",
+   "safely",
+   "get",
+   "pdfs",
+   "opening",
+   "cleanly",
+   "again",
+   "companion",
+   "bug",
+   "explainer",
+   "pin"
+  ],
+  "description": "The step-by-step fix for macOS Preview's sidecar crash: locate the stale sidecar metadata, clear it safely, and get your PDFs opening cleanly again. Companion to the sidecar bug explainer pin.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/2761c15a46514c5c88a3.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/8fa955620fc5a970ded5.png"
+   }
+  ],
+  "thumb": "library/thumbs/2761c15a46514c5c88a3.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "font-size-units",
+  "title": "Font Size Units Explained · px, em, rem Without the Confusion",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "font",
+   "size",
+   "units",
+   "explained",
+   "px",
+   "em",
+   "rem",
+   "without",
+   "confusion",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "font-size",
+   "unit",
+   "cheat",
+   "sheet",
+   "shows",
+   "each",
+   "scales",
+   "inherits",
+   "practical",
+   "rule",
+   "choosing",
+   "layout",
+   "sanity",
+   "component-relative",
+   "sizing",
+   "truly",
+   "mean",
+   "fixed"
+  ],
+  "description": "px, em, rem · which font-size unit when? This cheat sheet shows how each unit scales, what it inherits from, and the practical rule for choosing: rem for layout sanity, em for component-relative sizing, px when you truly mean fixed.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/a847d7048bfdf296a993.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/d8dccde003d0091211c8.png"
+   }
+  ],
+  "thumb": "library/thumbs/a847d7048bfdf296a993.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "r2880-paper-paths",
+  "title": "Four paper paths on the Epson R2880",
+  "category": "Dev Desk & Gear",
+  "keywords": [
+   "printer",
+   "paper",
+   "feed",
+   "epson",
+   "stylus",
+   "photo",
+   "r2880",
+   "four",
+   "paths",
+   "dev",
+   "desk",
+   "gear",
+   "match",
+   "slot",
+   "route"
+  ],
+  "description": "Match the paper feed and slot to the route through the printer.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/338910ac6d0373720a6c.png"
+   },
+   {
+    "label": "Grayscale",
+    "src": "library/art/aac41d0f7895c54ee82b.png"
+   },
+   {
+    "label": "Pink",
+    "src": "library/art/5c2f32aa9a2e864993ca.png"
+   }
+  ],
+  "thumb": "library/thumbs/338910ac6d0373720a6c.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "gemini-cli-sandbox-fix-pin",
+  "title": "Gemini CLI Sandbox Errors · The Fix",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "gemini",
+   "cli",
+   "sandbox",
+   "errors",
+   "fix",
+   "ai",
+   "tools",
+   "claude",
+   "tips",
+   "refusing",
+   "run",
+   "because",
+   "walks",
+   "flag",
+   "config",
+   "changes",
+   "let",
+   "execute",
+   "properly",
+   "macos",
+   "exact",
+   "settings",
+   "they",
+   "work",
+   "not",
+   "disable"
+  ],
+  "description": "Gemini CLI refusing to run because of sandbox errors? This fix walks the sandbox flag and config changes that let Gemini CLI execute properly on macOS · the exact settings, why they work, and what not to disable.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/408c0e5522add41946f2.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/56773c3d67437208b321.png"
+   }
+  ],
+  "thumb": "library/thumbs/408c0e5522add41946f2.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "01-git-never-edits-a-file",
+  "title": "Git Never Edits a File: How Git Actually Stores Your Work",
+  "category": "Git Without Fear",
+  "keywords": [
+   "object",
+   "model",
+   "repository",
+   "commit",
+   "history",
+   "blob",
+   "tree",
+   "storage",
+   "git",
+   "never",
+   "edits",
+   "file",
+   "actually",
+   "stores",
+   "work",
+   "without",
+   "fear",
+   "does",
+   "not",
+   "update",
+   "files",
+   "place",
+   "every",
+   "change",
+   "writes",
+   "brand",
+   "new",
+   "named",
+   "after",
+   "its",
+   "own",
+   "bytes"
+  ],
+  "description": "Git does not update files in place. Every change writes a brand new object named after its own bytes, and unchanged files are shared between commits instead of copied. This diagram shows the commit, tree, and blob graph behind it. Part 1 of 12 in How Git Really Stores Things.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/9532921cafb2a9982015.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/6ff4fbbbe2256abb6a8e.png"
+   }
+  ],
+  "thumb": "library/thumbs/9532921cafb2a9982015.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "02-not-logged-in-still-has-state",
+  "title": "How a cookie recognizes a browser session",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "privacy",
+   "browser",
+   "cookies",
+   "curl",
+   "session",
+   "cookie",
+   "recognizes",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "visits",
+   "site",
+   "connects",
+   "requests",
+   "over",
+   "time"
+  ],
+  "description": "Follow two browser visits to see how a site connects requests over time.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/100e0b06a911465e79ea.png"
+   }
+  ],
+  "thumb": "library/thumbs/100e0b06a911465e79ea.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "12-i-freed-20gb-and-lost-space",
+  "title": "I Freed 20 GB in Git and macOS Showed Less Free Space",
+  "category": "Git Without Fear",
+  "keywords": [
+   "object",
+   "model",
+   "repository",
+   "commit",
+   "history",
+   "blob",
+   "tree",
+   "storage",
+   "git",
+   "freed",
+   "20",
+   "gb",
+   "macos",
+   "showed",
+   "less",
+   "free",
+   "space",
+   "without",
+   "fear",
+   "dropped",
+   "70",
+   "objects",
+   "mac",
+   "reported",
+   "falling",
+   "66",
+   "gi",
+   "63",
+   "local",
+   "time",
+   "machine",
+   "snapshot"
+  ],
+  "description": "Git dropped 20.70 GB of objects and the Mac reported free space falling from 66 Gi to 63 Gi. A local Time Machine snapshot taken at 03:26 was still pinning the blocks. Deleting bytes and reclaiming space are separate events. Part 12 of 12 in How Git Really Stores Things.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/b90c1802b8e7aa2990fa.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/7e628f5dea02c3c522dc.png"
+   }
+  ],
+  "thumb": "library/thumbs/b90c1802b8e7aa2990fa.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "pin-03",
+  "title": "Identify each mouse button",
+  "category": "Dev Desk & Gear",
+  "keywords": [
+   "karabiner",
+   "mouse",
+   "gaming",
+   "button",
+   "remap",
+   "shortcuts",
+   "identify",
+   "each",
+   "redragon",
+   "dev",
+   "desk",
+   "gear"
+  ],
+  "description": "Identify each mouse button.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/77e35ed378979150cf5f.png"
+   }
+  ],
+  "thumb": "library/thumbs/77e35ed378979150cf5f.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "mogrify-convert-delete-simple",
+  "title": "ImageMagick mogrify · Convert a Whole Folder in One Command",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "imagemagick",
+   "mogrify",
+   "convert",
+   "whole",
+   "folder",
+   "command",
+   "img",
+   "magick",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "bulk",
+   "weapon",
+   "resize",
+   "reformat",
+   "every",
+   "image",
+   "no",
+   "loops",
+   "scripts",
+   "pin",
+   "shows",
+   "convert-and-clean-up",
+   "pattern",
+   "plus",
+   "flag",
+   "keeps",
+   "originals",
+   "safe"
+  ],
+  "description": "mogrify is ImageMagick's bulk weapon: convert, resize, or reformat every image in a folder with one command · no loops, no scripts. This pin shows the convert-and-clean-up pattern, plus the flag that keeps originals safe.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/d7487ebde7de679156d9.png"
+   }
+  ],
+  "thumb": "library/thumbs/d7487ebde7de679156d9.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "chromium-ax-crash-chrome-keeps-crashing-mac",
+  "title": "Why an accessibility setting can crash Chrome",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "accessibility",
+   "settings",
+   "chromium",
+   "ax",
+   "crash",
+   "mac",
+   "tips",
+   "fixes",
+   "trace",
+   "browser",
+   "subsystem"
+  ],
+  "description": "Trace a Mac browser crash through the accessibility subsystem.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/9b6adc860528c4f2783c.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/5aa03b3f2db4633481c8.png"
+   }
+  ],
+  "thumb": "library/thumbs/9b6adc860528c4f2783c.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "iterm2-copy-mode-pin3",
+  "title": "iTerm2 Copy Mode · Search, Yank, and Pro Moves",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "iterm2",
+   "copy",
+   "mode",
+   "search",
+   "yank",
+   "pro",
+   "moves",
+   "iterm",
+   "terminal",
+   "shortcuts",
+   "inside",
+   "scrollback",
+   "precisely",
+   "chain",
+   "copy-mode",
+   "commands",
+   "finish",
+   "series",
+   "pin",
+   "clipboard",
+   "workflow",
+   "fully",
+   "keyboard-driven"
+  ],
+  "description": "Search inside scrollback, yank precisely, and chain copy-mode commands in iTerm2 · the pro moves that finish the series. Pin 3 of 3: your terminal clipboard workflow, fully keyboard-driven.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/97bd13139c53ec342af8.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/e940e52a27d299db14cb.png"
+   }
+  ],
+  "thumb": "library/thumbs/97bd13139c53ec342af8.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "iterm2-copy-mode-pin1",
+  "title": "iTerm2 Copy Mode · Select Text Without Touching the Mouse",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "iterm2",
+   "copy",
+   "mode",
+   "select",
+   "text",
+   "without",
+   "touching",
+   "mouse",
+   "iterm",
+   "terminal",
+   "shortcuts",
+   "lets",
+   "entirely",
+   "keyboard",
+   "vim-style",
+   "movement",
+   "included",
+   "pin",
+   "entering",
+   "core",
+   "motions",
+   "about",
+   "feel",
+   "neglected"
+  ],
+  "description": "iTerm2's copy mode lets you select and copy terminal text entirely from the keyboard · vim-style movement included. Pin 1 of 3: entering copy mode, the core motions, and why your mouse is about to feel neglected.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/037e994c0d2bf625b5c9.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/598a4810ad9273b6a59d.png"
+   }
+  ],
+  "thumb": "library/thumbs/037e994c0d2bf625b5c9.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "iterm2-copy-mode-pin2",
+  "title": "iTerm2 Copy Mode · Selection Styles and Vim Motions",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "iterm2",
+   "copy",
+   "mode",
+   "selection",
+   "styles",
+   "vim",
+   "motions",
+   "iterm",
+   "terminal",
+   "shortcuts",
+   "character",
+   "line",
+   "block",
+   "plus",
+   "jump",
+   "across",
+   "output",
+   "fast",
+   "pin",
+   "keyboard-only",
+   "copying",
+   "series"
+  ],
+  "description": "Character, line, and block selection in iTerm2 copy mode · plus the vim motions that jump you across output fast. Pin 2 of 3 in the keyboard-only terminal copying series.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/b358b58348ed9cd6e126.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/214b371b7cd287323e88.png"
+   }
+  ],
+  "thumb": "library/thumbs/b358b58348ed9cd6e126.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "iterm2-window-resize-fix",
+  "title": "iTerm2 Windows Resizing Themselves? The Fix",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "iterm2",
+   "windows",
+   "resizing",
+   "themselves",
+   "fix",
+   "iterm",
+   "terminal",
+   "shortcuts",
+   "snapping",
+   "weird",
+   "sizes",
+   "their",
+   "own",
+   "culprit",
+   "usually",
+   "profile",
+   "setting",
+   "plus",
+   "macos",
+   "display",
+   "quirk",
+   "pin",
+   "shows",
+   "two",
+   "settings",
+   "change",
+   "so",
+   "stay",
+   "exactly",
+   "where",
+   "put"
+  ],
+  "description": "iTerm2 windows snapping to weird sizes or resizing on their own? The culprit is usually a profile setting plus a macOS display quirk · this pin shows the two settings to change so windows stay exactly where you put them.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/f3dc28e337ecb9c7e5bd.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/b752fef03b003c77590f.png"
+   }
+  ],
+  "thumb": "library/thumbs/f3dc28e337ecb9c7e5bd.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "key-bindings-and-keyboard-shortcuts-pin-4-keybinding-layers-and-conflicts",
+  "title": "Keybinding Layers & Conflicts · Why Your Shortcut Didn't Fire",
+  "category": "Keyboard Sorcery",
+  "keywords": [
+   "vim",
+   "keybinding",
+   "keyboard",
+   "shortcuts",
+   "modes",
+   "layers",
+   "conflicts",
+   "shortcut",
+   "didn",
+   "fire",
+   "key",
+   "bindings",
+   "sorcery",
+   "because",
+   "something",
+   "above",
+   "ate",
+   "keystroke",
+   "os",
+   "window",
+   "manager",
+   "terminal",
+   "app",
+   "plugin",
+   "pin",
+   "maps",
+   "layer",
+   "stack",
+   "shows",
+   "hunt",
+   "down",
+   "minutes"
+  ],
+  "description": "Your shortcut didn't fire because something above it ate the keystroke: OS → window manager → terminal → app → plugin. Pin 4 of 5 maps the keybinding layer stack and shows how to hunt down conflicts in minutes.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/8894ab07ed9a21d05d31.png"
+   }
+  ],
+  "thumb": "library/thumbs/8894ab07ed9a21d05d31.webp",
+  "video": null,
+  "videoStatus": "recorded"
+ },
+ {
+  "id": "pin3-flags",
+  "title": "ln Flags That Matter · Force, No-Clobber, and Friends",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "ln",
+   "flags",
+   "matter",
+   "force",
+   "no-clobber",
+   "friends",
+   "symlink",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "ll",
+   "actually",
+   "use",
+   "replace",
+   "directory",
+   "sanity",
+   "see",
+   "happened",
+   "pin",
+   "series",
+   "flag",
+   "reference",
+   "confident",
+   "linking"
+  ],
+  "description": "The ln flags you'll actually use: -f to replace, -n for directory sanity, -v to see what happened. Pin 3 of 3 in the symlink series · the flag reference for confident linking.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/282c0883a96339bf11a1.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/765909fab11b0e448b18.png"
+   }
+  ],
+  "thumb": "library/thumbs/282c0883a96339bf11a1.webp",
+  "video": null,
+  "videoStatus": "recorded"
+ },
+ {
+  "id": "pin-07",
+  "title": "Load your mouse rules",
+  "category": "Dev Desk & Gear",
+  "keywords": [
+   "karabiner",
+   "mouse",
+   "gaming",
+   "button",
+   "remap",
+   "shortcuts",
+   "load",
+   "rules",
+   "redragon",
+   "dev",
+   "desk",
+   "gear"
+  ],
+  "description": "Load your mouse rules.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/bde96e08dda0b3a7ff6a.png"
+   }
+  ],
+  "thumb": "library/thumbs/bde96e08dda0b3a7ff6a.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "transcriber-features",
+  "title": "Local Dictation Features · What On-Device Voice Can Do",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "local",
+   "dictation",
+   "features",
+   "on-device",
+   "voice",
+   "can",
+   "do",
+   "transcriber",
+   "ai",
+   "tools",
+   "claude",
+   "tips",
+   "actually",
+   "system-wide",
+   "typing",
+   "custom",
+   "vocabulary",
+   "automatic",
+   "punctuation",
+   "all",
+   "nothing",
+   "leaving",
+   "mac",
+   "feature",
+   "tour",
+   "pin",
+   "private",
+   "voice-to-text"
+  ],
+  "description": "What local dictation can actually do: system-wide voice typing, custom vocabulary, automatic punctuation · all on-device, nothing leaving your Mac. The feature tour pin for private voice-to-text.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/ecb05c08cae17be5c9ef.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/b354d3008ae598821e54.png"
+   }
+  ],
+  "thumb": "library/thumbs/ecb05c08cae17be5c9ef.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "transcriber-gotchas",
+  "title": "Local Dictation Gotchas · Fix the Weird Stuff",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "local",
+   "dictation",
+   "gotchas",
+   "fix",
+   "weird",
+   "stuff",
+   "transcriber",
+   "ai",
+   "tools",
+   "claude",
+   "tips",
+   "typing",
+   "wrong",
+   "window",
+   "hotkey",
+   "conflicts",
+   "mic",
+   "permission",
+   "loops",
+   "pin",
+   "covers",
+   "five",
+   "failure",
+   "modes",
+   "each"
+  ],
+  "description": "Dictation typing in the wrong window? Hotkey conflicts? Mic permission loops? The gotchas pin covers the five weird failure modes of local dictation and the fix for each.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/05a85bfc9482fea82d59.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/1dfe8ae0e54c9e5958d5.png"
+   }
+  ],
+  "thumb": "library/thumbs/05a85bfc9482fea82d59.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "transcriber-quickstart",
+  "title": "Local Dictation Quickstart · Voice to Text, No Cloud",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "local",
+   "dictation",
+   "quickstart",
+   "voice",
+   "text",
+   "no",
+   "cloud",
+   "transcriber",
+   "ai",
+   "tools",
+   "claude",
+   "tips",
+   "install",
+   "grant",
+   "mic",
+   "access",
+   "hit",
+   "hotkey",
+   "speak",
+   "appears",
+   "anywhere",
+   "cursor",
+   "private",
+   "offline",
+   "fast",
+   "five-minute",
+   "setup",
+   "pin",
+   "on-device",
+   "transcription"
+  ],
+  "description": "Local voice dictation quickstart: install, grant mic access, hit the hotkey, speak · text appears anywhere your cursor is. Private, offline, fast. The five-minute setup pin for on-device transcription.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/15b950fb2bbc506734b0.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/d43a6abd6e4ce50581c7.png"
+   }
+  ],
+  "thumb": "library/thumbs/15b950fb2bbc506734b0.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "lolbat",
+  "title": "lolbat · Syntax Highlighting Meets Rainbow Terminal",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "lolbat",
+   "syntax",
+   "highlighting",
+   "meets",
+   "rainbow",
+   "terminal",
+   "alias",
+   "shortcuts",
+   "combines",
+   "bat",
+   "lolcat",
+   "output",
+   "code",
+   "files",
+   "highlighted",
+   "colorful",
+   "once",
+   "setup",
+   "takes",
+   "30",
+   "seconds",
+   "upgrades",
+   "every",
+   "cat",
+   "command",
+   "ll",
+   "ever",
+   "run"
+  ],
+  "description": "lolbat combines bat's syntax highlighting with lolcat's rainbow output · code files in the terminal, highlighted and colorful at once. The alias setup takes 30 seconds and upgrades every cat command you'll ever run.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/4f68048e94990bdc9d2c.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/1f8748290ac6f52436ac.png"
+   }
+  ],
+  "thumb": "library/thumbs/4f68048e94990bdc9d2c.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "lolcat",
+  "title": "lolcat · Rainbow Your Terminal Output in One Pipe",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "lolcat",
+   "rainbow",
+   "terminal",
+   "output",
+   "pipe",
+   "alias",
+   "shortcuts",
+   "turns",
+   "any",
+   "into",
+   "anything",
+   "boring",
+   "logs",
+   "become",
+   "readable",
+   "joyful",
+   "color",
+   "install",
+   "command",
+   "use",
+   "everywhere",
+   "trick",
+   "makes",
+   "people",
+   "ask",
+   "wait",
+   "did",
+   "do"
+  ],
+  "description": "lolcat turns any terminal output into a rainbow: pipe anything into it and boring logs become readable, joyful color. Install in one command, use it everywhere · the terminal trick that makes people ask 'wait, how did you do that?'",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/1340e562f2b4cfcc4940.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/e3eaf5c0c8b5cbf1b41e.png"
+   }
+  ],
+  "thumb": "library/thumbs/1340e562f2b4cfcc4940.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "windowserver-dock-crash-fix",
+  "title": "Mac Screens Going Black? WindowServer + Dock Crash Fix",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "macos",
+   "troubleshooting",
+   "diagnostics",
+   "crash",
+   "fix",
+   "mac",
+   "screens",
+   "going",
+   "black",
+   "windowserver",
+   "dock",
+   "tips",
+   "fixes",
+   "random",
+   "logouts",
+   "can",
+   "trace",
+   "deadlock",
+   "triggered",
+   "by",
+   "hardware",
+   "pin",
+   "maps",
+   "diagnosis",
+   "log",
+   "signature",
+   "look",
+   "actually",
+   "stops",
+   "crashes"
+  ],
+  "description": "Random Mac logouts and black screens can trace to a WindowServer deadlock triggered by dock hardware. This pin maps the diagnosis · the log signature to look for and the fix that actually stops the crashes.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/c73c5f04cd3b8692034b.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/6198e2310736f65de286.png"
+   }
+  ],
+  "thumb": "library/thumbs/c73c5f04cd3b8692034b.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "preview-app-crash-fix",
+  "title": "macOS Preview Crashing? The Sidecar File Fix",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "macos",
+   "troubleshooting",
+   "diagnostics",
+   "crash",
+   "fix",
+   "preview",
+   "crashing",
+   "sidecar",
+   "file",
+   "mac",
+   "tips",
+   "fixes",
+   "app",
+   "certain",
+   "pdfs",
+   "images",
+   "cause",
+   "often",
+   "corrupted",
+   "metadata",
+   "not",
+   "document",
+   "shows",
+   "find",
+   "clear",
+   "so",
+   "opens",
+   "everything",
+   "again",
+   "no",
+   "reinstall",
+   "needed"
+  ],
+  "description": "Preview.app crashing on certain PDFs or images? The cause is often a corrupted sidecar metadata file, not the document. This fix shows how to find and clear it so Preview opens everything again · no reinstall needed.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/501791b464ce37496297.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/60a8d83e6319a7c5b286.png"
+   }
+  ],
+  "thumb": "library/thumbs/501791b464ce37496297.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "key-bindings-and-keyboard-shortcuts-pin-5-how-to-make-apps-feel-vim-ish",
+  "title": "Make Any App Feel Vim-ish · Modal Keys Everywhere",
+  "category": "Keyboard Sorcery",
+  "keywords": [
+   "vim",
+   "keybinding",
+   "keyboard",
+   "shortcuts",
+   "modes",
+   "make",
+   "any",
+   "app",
+   "feel",
+   "vim-ish",
+   "modal",
+   "keys",
+   "everywhere",
+   "key",
+   "bindings",
+   "sorcery",
+   "bring",
+   "model",
+   "browser",
+   "editor",
+   "terminal",
+   "extensions",
+   "settings",
+   "every",
+   "answer",
+   "hjkl",
+   "pin",
+   "payoff",
+   "series"
+  ],
+  "description": "Bring vim's keyboard model to your browser, editor, and terminal: extensions, settings, and bindings that make every app answer to hjkl. Pin 5 of 5 · the payoff pin for the keyboard sorcery series.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/01688ce584fdd57facc1.png"
+   }
+  ],
+  "thumb": "library/thumbs/01688ce584fdd57facc1.webp",
+  "video": null,
+  "videoStatus": "recorded"
+ },
+ {
+  "id": "mogrify-convert-delete",
+  "title": "Batch-convert images with ImageMagick",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "mogrify",
+   "convert",
+   "delete",
+   "img",
+   "magick",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "file",
+   "conversion",
+   "workflow",
+   "identify",
+   "happens",
+   "originals"
+  ],
+  "description": "Follow the file conversion workflow and identify what happens to the originals.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/ba450b38053106f4873f.png"
+   }
+  ],
+  "thumb": "library/thumbs/ba450b38053106f4873f.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "monithor-4gb-rollover",
+  "title": "MoniThor and the 4 GB counter rollover",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "macos",
+   "troubleshooting",
+   "diagnostics",
+   "crash",
+   "fix",
+   "monithor",
+   "4gb",
+   "rollover",
+   "mac",
+   "tips",
+   "fixes",
+   "wrapping",
+   "network",
+   "counter",
+   "interrupt",
+   "menu",
+   "monitor"
+  ],
+  "description": "See how a wrapping network counter can interrupt a menu bar monitor.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/8addf80aaf8c13f07ec4.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/a0ada602a62496e52d90.png"
+   }
+  ],
+  "thumb": "library/thumbs/8addf80aaf8c13f07ec4.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "monithor-keeps-crashing-mac",
+  "title": "Track down a MoniThor crash on Mac",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "macos",
+   "troubleshooting",
+   "diagnostics",
+   "crash",
+   "fix",
+   "monithor",
+   "keeps",
+   "crashing",
+   "mac",
+   "tips",
+   "fixes",
+   "network",
+   "counters",
+   "investigation"
+  ],
+  "description": "Follow network counters through the crash investigation.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/4929280b32fa8e04c1a9.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/622e2d073fdbc0b69a34.png"
+   }
+  ],
+  "thumb": "library/thumbs/4929280b32fa8e04c1a9.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "monithor-keeps-crashing-why",
+  "title": "Why MoniThor keeps crashing",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "macos",
+   "troubleshooting",
+   "diagnostics",
+   "crash",
+   "fix",
+   "monithor",
+   "keeps",
+   "crashing",
+   "mac",
+   "here",
+   "tips",
+   "fixes",
+   "trace",
+   "back",
+   "counter",
+   "values",
+   "reads"
+  ],
+  "description": "Trace the crash back to the counter values MoniThor reads.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/8e5275032e614182945b.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/18053a87af8c184074ab.png"
+   }
+  ],
+  "thumb": "library/thumbs/8e5275032e614182945b.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "monithor-keeps-quitting",
+  "title": "Why MoniThor quits unexpectedly",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "macos",
+   "troubleshooting",
+   "diagnostics",
+   "crash",
+   "fix",
+   "monithor",
+   "keeps",
+   "quitting",
+   "mac",
+   "tips",
+   "fixes",
+   "read",
+   "sequence",
+   "leading",
+   "menu",
+   "monitor",
+   "sudden",
+   "exit"
+  ],
+  "description": "Read the sequence leading up to a menu bar monitor's sudden exit.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/3f17c561398d5b83f6b8.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/6243bade3501f751e77d.png"
+   }
+  ],
+  "thumb": "library/thumbs/3f17c561398d5b83f6b8.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "monithor-what-actually-works",
+  "title": "What worked for the MoniThor crash",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "macos",
+   "troubleshooting",
+   "diagnostics",
+   "crash",
+   "fix",
+   "monithor",
+   "actually",
+   "works",
+   "mac",
+   "tips",
+   "fixes",
+   "investigated",
+   "repeating",
+   "counter-related"
+  ],
+  "description": "Compare the fixes investigated for a repeating counter-related crash.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/7ff03bb53b14183c980d.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/d1d714006900490f9cd9.png"
+   }
+  ],
+  "thumb": "library/thumbs/7ff03bb53b14183c980d.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "f8-pointer-keys",
+  "title": "Move the pointer with your keyboard",
+  "category": "Keyboard Sorcery",
+  "keywords": [
+   "f8",
+   "mouse",
+   "keys",
+   "accessibility",
+   "arrows",
+   "keyboard",
+   "pointer",
+   "cursor",
+   "move",
+   "sorcery",
+   "use",
+   "mode",
+   "arrow"
+  ],
+  "description": "Use the F8 mouse mode and arrow keys to move the pointer.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/9c3e4c604952d150a4c8.png"
+   },
+   {
+    "label": "Grayscale",
+    "src": "library/art/6f50ab7f1f4638d10163.png"
+   },
+   {
+    "label": "Pink",
+    "src": "library/art/e82b0950ade11c4092f0.png"
+   }
+  ],
+  "thumb": "library/thumbs/9c3e4c604952d150a4c8.webp",
+  "video": null,
+  "videoStatus": "recorded"
+ },
+ {
+  "id": "mvc-vs-orm-model-vs-mcp-pin",
+  "title": "MVC Model vs. ORM Model vs. MCP · Same Word, Three Meanings",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "mvc",
+   "model",
+   "vs",
+   "orm",
+   "mcp",
+   "same",
+   "word",
+   "three",
+   "meanings",
+   "terminology",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "means",
+   "different",
+   "things",
+   "orms",
+   "mixing",
+   "up",
+   "muddles",
+   "every",
+   "architecture",
+   "conversation",
+   "pin",
+   "separates",
+   "cleanly",
+   "diagram",
+   "each"
+  ],
+  "description": "'Model' means three different things in MVC, ORMs, and MCP · and mixing them up muddles every architecture conversation. This terminology pin separates the three cleanly with one diagram each.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/065828779a880567373d.png"
+   }
+  ],
+  "thumb": "library/thumbs/065828779a880567373d.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "less-cheat-sheet",
+  "title": "Navigate a file with less",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "less",
+   "terminal",
+   "pager",
+   "navigation",
+   "keyboard",
+   "shell",
+   "navigate",
+   "file",
+   "cheat",
+   "sheet",
+   "shortcuts",
+   "move",
+   "through",
+   "long",
+   "output",
+   "jump",
+   "start",
+   "end"
+  ],
+  "description": "Move through long terminal output and jump to the start or end.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/63586e7a5e914451b3c2.png"
+   },
+   {
+    "label": "Grayscale",
+    "src": "library/art/8b2930dc8f542cb79c41.png"
+   },
+   {
+    "label": "Pink",
+    "src": "library/art/b8e0eb787b80a591ad13.png"
+   }
+  ],
+  "thumb": "library/thumbs/63586e7a5e914451b3c2.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "vim-folding-05-navigation",
+  "title": "Navigating by Folds · zj, zk, and Structure Jumping",
+  "category": "Vim, But Make It Make Sense",
+  "keywords": [
+   "navigating",
+   "by",
+   "folds",
+   "zj",
+   "zk",
+   "structure",
+   "jumping",
+   "vim",
+   "but",
+   "make",
+   "sense",
+   "jump",
+   "between",
+   "navigate",
+   "file",
+   "its",
+   "instead",
+   "scrolling",
+   "series",
+   "shows",
+   "fold-based",
+   "movement",
+   "plus",
+   "bracket",
+   "fold",
+   "edges"
+  ],
+  "description": "Jump between vim folds with zj and zk · navigate a file by its structure instead of scrolling. Series 5/6 shows fold-based movement plus the [z and ]z bracket to fold edges.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/6ced134e3339b3e10402.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/9881d4ed32cdc7ce44f4.png"
+   }
+  ],
+  "thumb": "library/thumbs/6ced134e3339b3e10402.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "notebooklm-setup",
+  "title": "NotebookLM Setup · From Zero to AI Research Assistant",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "notebooklm",
+   "setup",
+   "zero",
+   "ai",
+   "research",
+   "assistant",
+   "tools",
+   "claude",
+   "tips",
+   "pin",
+   "create",
+   "notebook",
+   "load",
+   "sources",
+   "turn",
+   "google",
+   "into",
+   "cites",
+   "own",
+   "documents",
+   "clean-start",
+   "walkthrough",
+   "first",
+   "serious"
+  ],
+  "description": "NotebookLM setup in one pin: create a notebook, load your sources, and turn Google's AI into a research assistant that cites your own documents. The clean-start walkthrough for your first serious notebook.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/ce9d3abf9b0833023ec3.png"
+   }
+  ],
+  "thumb": "library/thumbs/ce9d3abf9b0833023ec3.webp",
+  "video": null,
+  "videoStatus": "recorded"
+ },
+ {
+  "id": "npm-cache-pin",
+  "title": "npm Cache Explained · What It Stores and When to Clear It",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "npm",
+   "cache",
+   "explained",
+   "stores",
+   "clear",
+   "terminology",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "demystified",
+   "actually",
+   "lives",
+   "clean",
+   "needs",
+   "force",
+   "verify",
+   "command",
+   "fixes",
+   "most",
+   "weirdness",
+   "without",
+   "nuking",
+   "anything",
+   "pin",
+   "no",
+   "cargo-culting"
+  ],
+  "description": "The npm cache demystified: what actually lives in it, why 'npm cache clean' needs --force, and the verify command that fixes most cache weirdness without nuking anything. One pin, no cargo-culting.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/83687f2c5967102d3145.png"
+   }
+  ],
+  "thumb": "library/thumbs/83687f2c5967102d3145.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "am-activity-monitor",
+  "title": "Open Activity Monitor with a keyboard shortcut",
+  "category": "Keyboard Sorcery",
+  "keywords": [
+   "karabiner",
+   "elements",
+   "macos",
+   "keyboard",
+   "remap",
+   "custom",
+   "shortcut",
+   "key",
+   "binding",
+   "open",
+   "activity",
+   "monitor",
+   "sorcery",
+   "process",
+   "viewer"
+  ],
+  "description": "Use a Karabiner shortcut to reach the Mac process viewer.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/0d304b0604734abc1ad0.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/1224911916aec6bcac58.png"
+   }
+  ],
+  "thumb": "library/thumbs/0d304b0604734abc1ad0.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "mt-multitimer",
+  "title": "Open MultiTimer from the keyboard",
+  "category": "Keyboard Sorcery",
+  "keywords": [
+   "karabiner",
+   "elements",
+   "shortcut",
+   "macos",
+   "launcher",
+   "custom",
+   "keyboard",
+   "key",
+   "binding",
+   "remap",
+   "open",
+   "multitimer",
+   "sorcery",
+   "short",
+   "sequence",
+   "launch",
+   "timer"
+  ],
+  "description": "Map a short key sequence to launch the timer app on Mac.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/7d1e4a3417234ede1766.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/d1b62b4fe95b0d65d29c.png"
+   }
+  ],
+  "thumb": "library/thumbs/7d1e4a3417234ede1766.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "vim-folding-03-open-close",
+  "title": "Opening & Closing Vim Folds · zo, zc, za",
+  "category": "Vim, But Make It Make Sense",
+  "keywords": [
+   "opening",
+   "closing",
+   "vim",
+   "folds",
+   "zo",
+   "zc",
+   "za",
+   "but",
+   "make",
+   "sense",
+   "open",
+   "close",
+   "without",
+   "thinking",
+   "opens",
+   "closes",
+   "toggles",
+   "plus",
+   "capital",
+   "variants",
+   "recurse",
+   "series",
+   "makes",
+   "fold",
+   "flow",
+   "feel",
+   "like",
+   "breathing"
+  ],
+  "description": "Open and close vim folds without thinking: zo opens, zc closes, za toggles · plus the capital variants that recurse. Series 3/6 makes fold flow feel like breathing.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/858c6c6298909b6281f4.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/ae1eb778dc5afed1686f.png"
+   }
+  ],
+  "thumb": "library/thumbs/858c6c6298909b6281f4.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "one-handed-page-keys",
+  "title": "Page Up and Page Down with one hand",
+  "category": "Keyboard Sorcery",
+  "keywords": [
+   "keyboard",
+   "paging",
+   "scroll",
+   "mac",
+   "accessibility",
+   "page",
+   "up",
+   "down",
+   "hand",
+   "handed",
+   "keys",
+   "sorcery",
+   "navigate",
+   "long",
+   "documents",
+   "without",
+   "reaching",
+   "across"
+  ],
+  "description": "Navigate long documents without reaching across the keyboard.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/eb29b11400855f589476.png"
+   },
+   {
+    "label": "Grayscale",
+    "src": "library/art/184a4c4e4b7aebfd7d9e.png"
+   },
+   {
+    "label": "Pink",
+    "src": "library/art/9a9f6d2a58fff48dbd42.png"
+   }
+  ],
+  "thumb": "library/thumbs/eb29b11400855f589476.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "monithor-fix-came-back",
+  "title": "Why the MoniThor crash came back",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "macos",
+   "troubleshooting",
+   "diagnostics",
+   "crash",
+   "fix",
+   "patched",
+   "crashed",
+   "again",
+   "monithor",
+   "mac",
+   "tips",
+   "fixes",
+   "evidence",
+   "first",
+   "patch",
+   "appeared",
+   "solve",
+   "problem"
+  ],
+  "description": "Follow the evidence after a first patch appeared to solve the problem.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/796cd70e05942a5f0a7e.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/88cb66d6e3c8c2957bc1.png"
+   }
+  ],
+  "thumb": "library/thumbs/796cd70e05942a5f0a7e.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "perl-transliteration-pin",
+  "title": "Perl's tr/// · Transliteration in One Line",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "perl",
+   "tr",
+   "transliteration",
+   "line",
+   "terminology",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "operator",
+   "swaps",
+   "characters",
+   "pass",
+   "case",
+   "conversion",
+   "character",
+   "counting",
+   "cleanup",
+   "no",
+   "regex",
+   "engine",
+   "needed",
+   "one-liner",
+   "patterns",
+   "make",
+   "sharpest",
+   "small",
+   "knife",
+   "drawer"
+  ],
+  "description": "Perl's tr/// operator swaps characters in one pass · case conversion, character counting, cleanup · no regex engine needed. The one-liner patterns that make tr the sharpest small knife in the Perl drawer.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/2408665375d220e33717.png"
+   }
+  ],
+  "thumb": "library/thumbs/2408665375d220e33717.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "preview-sidecar-c4-pin",
+  "title": "Preview Sidecar Bug · The C4 Architecture View",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "preview",
+   "sidecar",
+   "bug",
+   "c4",
+   "architecture",
+   "view",
+   "redo",
+   "mac",
+   "tips",
+   "fixes",
+   "drawn",
+   "diagram",
+   "filesystem",
+   "store",
+   "interaction",
+   "breaks",
+   "software-architecture",
+   "eyes",
+   "macos",
+   "annoyance"
+  ],
+  "description": "The Preview sidecar bug drawn as a C4 architecture diagram: Preview, the filesystem, the sidecar store, and the interaction that breaks. Software-architecture eyes on a macOS annoyance.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/b4e6a73965bc5d0ff4f9.png"
+   }
+  ],
+  "thumb": "library/thumbs/b4e6a73965bc5d0ff4f9.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "preview-sidecar-sequence-pin",
+  "title": "Preview Sidecar Bug · The Sequence Diagram",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "preview",
+   "sidecar",
+   "bug",
+   "sequence",
+   "diagram",
+   "redo",
+   "mac",
+   "tips",
+   "fixes",
+   "every",
+   "call",
+   "between",
+   "macos",
+   "file",
+   "order",
+   "until",
+   "corruption",
+   "timeline",
+   "view",
+   "completes",
+   "series"
+  ],
+  "description": "The Preview sidecar bug as a sequence diagram: every call between Preview, macOS, and the sidecar file, in order, until the corruption. The timeline view that completes the sidecar series.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/e273fb0e004d72bec513.png"
+   }
+  ],
+  "thumb": "library/thumbs/e273fb0e004d72bec513.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "preview-sidecar-collision-pin",
+  "title": "Preview Sidecar Collision · The Moment It Breaks",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "preview",
+   "sidecar",
+   "collision",
+   "moment",
+   "breaks",
+   "redo",
+   "mac",
+   "tips",
+   "fixes",
+   "exact",
+   "heart",
+   "bug",
+   "two",
+   "writers",
+   "metadata",
+   "file",
+   "no",
+   "lock",
+   "pin",
+   "freezes",
+   "failure",
+   "so",
+   "understand",
+   "crash",
+   "timing-dependent"
+  ],
+  "description": "The exact collision at the heart of the Preview sidecar bug: two writers, one metadata file, no lock. This pin freezes the failure moment so you understand why the crash is timing-dependent.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/0ac6350d8f5f13008ef1.png"
+   }
+  ],
+  "thumb": "library/thumbs/0ac6350d8f5f13008ef1.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "preview-sidecar-deep-dive-page2",
+  "title": "Preview Sidecar Deep Dive · What's Actually in Those Files",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "preview",
+   "sidecar",
+   "deep",
+   "dive",
+   "actually",
+   "those",
+   "files",
+   "redo",
+   "mac",
+   "tips",
+   "fixes",
+   "into",
+   "macos",
+   "metadata",
+   "format",
+   "writes",
+   "certain",
+   "edit",
+   "sequences",
+   "corrupt",
+   "page",
+   "series",
+   "people",
+   "who",
+   "want",
+   "whole",
+   "story"
+  ],
+  "description": "Deep dive into macOS Preview's sidecar files: the metadata format, when Preview writes them, and why certain edit sequences corrupt. Page 2 of the sidecar series for people who want the whole story.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/5c110f504483319eeed4.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/29b5e1d6dc81b2fb31aa.png"
+   }
+  ],
+  "thumb": "library/thumbs/5c110f504483319eeed4.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "puppeteer-vs-playwright",
+  "title": "Puppeteer vs. Playwright · Which Browser Automation Tool?",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "puppeteer",
+   "vs",
+   "playwright",
+   "browser",
+   "automation",
+   "tool",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "compared",
+   "coverage",
+   "api",
+   "design",
+   "auto-waiting",
+   "who",
+   "shipping",
+   "features",
+   "faster",
+   "pin",
+   "honest",
+   "verdict",
+   "cases",
+   "where",
+   "losing",
+   "still",
+   "right",
+   "pick"
+  ],
+  "description": "Puppeteer vs. Playwright compared: browser coverage, API design, auto-waiting, and who's shipping features faster. One pin, an honest verdict, and the cases where the 'losing' tool is still the right pick.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/8e1a16b0f24b8cfb46a7.png"
+   }
+  ],
+  "thumb": "library/thumbs/8e1a16b0f24b8cfb46a7.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "rccf-formula-pin",
+  "title": "The RCCF prompt formula",
+  "category": "Business Systems",
+  "keywords": [
+   "rccf",
+   "formula",
+   "pin",
+   "dan",
+   "martell",
+   "system",
+   "business",
+   "systems",
+   "four-part",
+   "structure",
+   "tell",
+   "need",
+   "produce"
+  ],
+  "description": "Use a four-part structure to tell an AI what you need it to produce.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/638144862f93cfe5cb74.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/6e99ac3880e25df620c7.png"
+   }
+  ],
+  "thumb": "library/thumbs/638144862f93cfe5cb74.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "rclone-drive-pacer",
+  "title": "How rclone paces Google Drive requests",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "rclone",
+   "drive",
+   "pacer",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "timing",
+   "requests",
+   "affects",
+   "transfer"
+  ],
+  "description": "See how timing requests affects a Drive transfer.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/573f0b2b9c7090d925dc.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/59c97cc1074802d7208d.png"
+   }
+  ],
+  "thumb": "library/thumbs/573f0b2b9c7090d925dc.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "rclone-turbo-steps",
+  "title": "rclone Turbo Mode · The Flags That Make Transfers Fly",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "rclone",
+   "turbo",
+   "mode",
+   "flags",
+   "make",
+   "transfers",
+   "fly",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "feels",
+   "slow",
+   "until",
+   "tune",
+   "checkers",
+   "chunk-size",
+   "multiply",
+   "cloud",
+   "sync",
+   "speed",
+   "pin",
+   "lists",
+   "steps",
+   "order",
+   "copy",
+   "watch",
+   "transfer",
+   "times",
+   "collapse"
+  ],
+  "description": "rclone feels slow until you tune it: transfers, checkers, and chunk-size flags that multiply your cloud sync speed. This pin lists the turbo steps in order · copy the flags, watch your transfer times collapse.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/001e4188b6f1b598972c.png"
+   }
+  ],
+  "thumb": "library/thumbs/001e4188b6f1b598972c.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "read-plist-options-pin",
+  "title": "Read Any .plist on macOS · defaults, plutil, and Friends",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "read",
+   "any",
+   "plist",
+   "macos",
+   "defaults",
+   "plutil",
+   "friends",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "three",
+   "ways",
+   "preferences",
+   "pretty-printing",
+   "file",
+   "xcode",
+   "want",
+   "gui",
+   "pin",
+   "covers",
+   "each",
+   "tool",
+   "wins",
+   "syntax",
+   "ll",
+   "actually",
+   "remember"
+  ],
+  "description": "Three ways to read a macOS .plist: defaults read for preferences, plutil -p for pretty-printing any file, and Xcode when you want a GUI. One pin covers when each tool wins and the syntax you'll actually remember.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/4867145e4c0280444bfb.png"
+   }
+  ],
+  "thumb": "library/thumbs/4867145e4c0280444bfb.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "head",
+  "title": "Read the first lines of a file with head",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "head",
+   "bash",
+   "zsh",
+   "terminal",
+   "shell",
+   "file",
+   "bytes",
+   "lines",
+   "command",
+   "read",
+   "first",
+   "shortcuts",
+   "choose",
+   "many",
+   "beginning"
+  ],
+  "description": "Choose how many lines or bytes to read from the beginning of a file.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/8ce7810412b8ae6ac8d8.png"
+   },
+   {
+    "label": "Grayscale",
+    "src": "library/art/9f3b3def208faee43c7a.png"
+   },
+   {
+    "label": "Pink",
+    "src": "library/art/4afc44856d0c6a6ce6be.png"
+   }
+  ],
+  "thumb": "library/thumbs/8ce7810412b8ae6ac8d8.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "redragon-mouse-remap",
+  "title": "Remap a Redragon mouse on Mac",
+  "category": "Keyboard Sorcery",
+  "keywords": [
+   "custom",
+   "keyboard",
+   "macos",
+   "shortcut",
+   "key",
+   "binding",
+   "remap",
+   "karabiner",
+   "elements",
+   "redragon",
+   "mouse",
+   "sorcery",
+   "connect",
+   "physical",
+   "button",
+   "action"
+  ],
+  "description": "Connect a physical mouse button to a custom action with Karabiner.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/9dc8a687cf57a444adb1.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/03ceb12068e35fec6382.png"
+   }
+  ],
+  "thumb": "library/thumbs/9dc8a687cf57a444adb1.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "pin-06",
+  "title": "Remap the side buttons",
+  "category": "Dev Desk & Gear",
+  "keywords": [
+   "karabiner",
+   "mouse",
+   "gaming",
+   "button",
+   "remap",
+   "shortcuts",
+   "side",
+   "buttons",
+   "redragon",
+   "dev",
+   "desk",
+   "gear"
+  ],
+  "description": "Remap the side buttons.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/74fd4eedc1d04f123cc5.png"
+   }
+  ],
+  "thumb": "library/thumbs/74fd4eedc1d04f123cc5.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "pin-01",
+  "title": "Remap your Redragon gaming mouse",
+  "category": "Dev Desk & Gear",
+  "keywords": [
+   "karabiner",
+   "mouse",
+   "gaming",
+   "button",
+   "remap",
+   "shortcuts",
+   "redragon",
+   "dev",
+   "desk",
+   "gear"
+  ],
+  "description": "Remap your Redragon gaming mouse.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/6e02b6c82bdde5cf1db8.png"
+   }
+  ],
+  "thumb": "library/thumbs/6e02b6c82bdde5cf1db8.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "05-what-to-do-if-shared",
+  "title": "Reset a session after sharing a cookie",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "privacy",
+   "cookie",
+   "reset",
+   "pinterest",
+   "sign",
+   "out",
+   "browser",
+   "session",
+   "after",
+   "sharing",
+   "curl",
+   "cookies",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "sign-out",
+   "cleanup",
+   "steps",
+   "accidental",
+   "exposure"
+  ],
+  "description": "Follow the sign-out and cookie cleanup steps after accidental exposure.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/d56077dd86385c4eaeac.png"
+   }
+  ],
+  "thumb": "library/thumbs/d56077dd86385c4eaeac.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "rg-xargs-pinterest-pin-playwright",
+  "title": "rg + xargs in Action · A Real Playwright Refactor",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "rg",
+   "xargs",
+   "action",
+   "real",
+   "playwright",
+   "refactor",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "pipeline",
+   "job",
+   "renaming",
+   "api",
+   "across",
+   "test",
+   "suite",
+   "command",
+   "see",
+   "pattern",
+   "applied",
+   "not",
+   "just",
+   "explained",
+   "search",
+   "filter",
+   "edit",
+   "verify"
+  ],
+  "description": "The rg | xargs pipeline on a real job: renaming an API across a Playwright test suite in one command. See the pattern applied, not just explained · search, filter, edit, verify.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/b0e35f9bc8e17022c982.png"
+   }
+  ],
+  "thumb": "library/thumbs/b0e35f9bc8e17022c982.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "rg-xargs-pinterest-pin-final",
+  "title": "rg + xargs · Find and Fix Across a Whole Codebase",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "rg",
+   "xargs",
+   "find",
+   "fix",
+   "across",
+   "whole",
+   "codebase",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "ripgrep",
+   "finds",
+   "fixes",
+   "pattern",
+   "edits",
+   "every",
+   "matching",
+   "file",
+   "pipeline",
+   "mass",
+   "renames",
+   "import",
+   "swaps",
+   "config",
+   "changes",
+   "exact",
+   "syntax",
+   "plus",
+   "flag",
+   "saves",
+   "spaces"
+  ],
+  "description": "ripgrep finds it, xargs fixes it: the rg | xargs pattern edits every matching file in one pipeline · mass renames, import swaps, config changes. The exact syntax plus the -0 flag that saves you from spaces in filenames.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/32f342ee86328b66c863.png"
+   }
+  ],
+  "thumb": "library/thumbs/32f342ee86328b66c863.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "02-same-bytes-same-name",
+  "title": "Same Bytes, Same Name: How Git Content Addressing Works",
+  "category": "Git Without Fear",
+  "keywords": [
+   "object",
+   "model",
+   "repository",
+   "commit",
+   "history",
+   "blob",
+   "tree",
+   "storage",
+   "git",
+   "same",
+   "bytes",
+   "name",
+   "content",
+   "addressing",
+   "works",
+   "without",
+   "fear",
+   "names",
+   "every",
+   "by",
+   "sha1",
+   "its",
+   "own",
+   "so",
+   "two",
+   "identical",
+   "files",
+   "anywhere",
+   "world",
+   "get",
+   "stored",
+   "once"
+  ],
+  "description": "Git names every object by the sha1 of its own bytes, so two identical files anywhere in the world get the same name and are stored once. Flip one byte and you get a completely different name and a second object. Part 2 of 12 in How Git Really Stores Things.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/49df0d14270f91cac760.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/2525d73f114ac9b2ff43.png"
+   }
+  ],
+  "thumb": "library/thumbs/49df0d14270f91cac760.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "pin-sessnap",
+  "title": "Save an AI chat with sessnap",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "save",
+   "every",
+   "ai",
+   "chat",
+   "before",
+   "restart",
+   "sessnap",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "capture",
+   "conversation",
+   "restarting",
+   "terminal",
+   "session"
+  ],
+  "description": "Capture a conversation before restarting your terminal session.",
+  "images": [
+   {
+    "label": "Carbon",
+    "src": "library/art/bf6f43121d69698c6b59.png"
+   },
+   {
+    "label": "Dark",
+    "src": "library/art/3a42efec6da01108df7c.png"
+   },
+   {
+    "label": "Light",
+    "src": "library/art/12de2b710fca2abcde03.png"
+   },
+   {
+    "label": "Pink",
+    "src": "library/art/0953e556ae47da2328d8.png"
+   }
+  ],
+  "thumb": "library/thumbs/bf6f43121d69698c6b59.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "sessnap-rainbow",
+  "title": "Save an AI chat with sessnap · diagram",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "save",
+   "every",
+   "ai",
+   "chat",
+   "before",
+   "restart",
+   "sessnap",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "path",
+   "active",
+   "conversation",
+   "saved",
+   "snapshot"
+  ],
+  "description": "Follow the path from an active conversation to a saved snapshot.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/41376e29d6280bf9eee1.png"
+   },
+   {
+    "label": "Grayscale",
+    "src": "library/art/5af125b1399c765eac29.png"
+   },
+   {
+    "label": "Pink",
+    "src": "library/art/5a8bc1a7de982995d975.png"
+   }
+  ],
+  "thumb": "library/thumbs/41376e29d6280bf9eee1.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "sessnap-cheat-sheet",
+  "title": "The sessnap command reference",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "save",
+   "every",
+   "ai",
+   "chat",
+   "before",
+   "restart",
+   "sessnap",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "essentials",
+   "saving",
+   "conversation"
+  ],
+  "description": "Find the essentials for saving a conversation before a restart.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/5d1321ae3bf20eac49f7.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/b83414b1a3bded5bb298.png"
+   }
+  ],
+  "thumb": "library/thumbs/5d1321ae3bf20eac49f7.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "sessnap-seven-rows",
+  "title": "Seven steps through a sessnap workflow",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "save",
+   "every",
+   "ai",
+   "chat",
+   "before",
+   "restart",
+   "sessnap",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "work",
+   "compact",
+   "reference",
+   "taking",
+   "conversation",
+   "snapshots"
+  ],
+  "description": "Work through a compact reference for taking conversation snapshots.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/860ef723f66cf7603496.png"
+   }
+  ],
+  "thumb": "library/thumbs/860ef723f66cf7603496.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "save-then-undo-crash",
+  "title": "Why Preview crashes after Save and Undo",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "macos",
+   "troubleshooting",
+   "diagnostics",
+   "crash",
+   "fix",
+   "save",
+   "then",
+   "undo",
+   "mac",
+   "tips",
+   "fixes",
+   "edit",
+   "sequence",
+   "bring",
+   "down",
+   "preview"
+  ],
+  "description": "Follow the edit sequence that can bring down macOS Preview.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/9c941ab5a85f5dc6ff9a.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/f67c3f599b857f2e9d28.png"
+   }
+  ],
+  "thumb": "library/thumbs/9c941ab5a85f5dc6ff9a.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "screenpipe-selfhost-progress",
+  "title": "Self-hosting Screenpipe",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "screenpipe",
+   "selfhost",
+   "progress",
+   "ai",
+   "tools",
+   "claude",
+   "tips",
+   "local",
+   "setup",
+   "working",
+   "pieces",
+   "remaining",
+   "obstacles"
+  ],
+  "description": "Follow a local Screenpipe setup through its working pieces and remaining obstacles.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/4457c4425bd6ec76a83b.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/b776e27ef4784d9b45c1.png"
+   }
+  ],
+  "thumb": "library/thumbs/4457c4425bd6ec76a83b.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "seven-ai-terms",
+  "title": "Seven AI terms worth knowing",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "large",
+   "language",
+   "models",
+   "artificial",
+   "intelligence",
+   "ai",
+   "seven",
+   "terms",
+   "worth",
+   "knowing",
+   "things",
+   "tools",
+   "claude",
+   "tips",
+   "decode",
+   "vocabulary",
+   "shows",
+   "everyday"
+  ],
+  "description": "Decode the vocabulary that shows up in everyday AI tools.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/b18a392a5cc4bdbc0a24.png"
+   },
+   {
+    "label": "Grayscale",
+    "src": "library/art/865b7a762f9199fc109d.png"
+   },
+   {
+    "label": "Pink",
+    "src": "library/art/62d1e488cf500f4c43c2.png"
+   }
+  ],
+  "thumb": "library/thumbs/b18a392a5cc4bdbc0a24.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "alias-arguments-pin",
+  "title": "Shell Aliases With Arguments · The Trick Aliases Can't Do Alone",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "shell",
+   "aliases",
+   "arguments",
+   "trick",
+   "can",
+   "do",
+   "alone",
+   "alias",
+   "terminal",
+   "shortcuts",
+   "take",
+   "but",
+   "functions",
+   "cheat",
+   "sheet",
+   "shows",
+   "exact",
+   "pattern",
+   "upgrade",
+   "any",
+   "into",
+   "argument-taking",
+   "command",
+   "snippet",
+   "endless",
+   "custom",
+   "cli",
+   "bash",
+   "zsh"
+  ],
+  "description": "Shell aliases can't take arguments · but functions can, and this terminal cheat sheet shows the exact pattern to upgrade any alias into an argument-taking command. One snippet, endless custom CLI shortcuts for bash and zsh.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/e3a4064baace9f28d484.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/67e580335c90263a55f8.png"
+   }
+  ],
+  "thumb": "library/thumbs/e3a4064baace9f28d484.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "shift-space-backspace",
+  "title": "Use Shift and Space for Backspace",
+  "category": "Keyboard Sorcery",
+  "keywords": [
+   "custom",
+   "keyboard",
+   "macos",
+   "shortcut",
+   "key",
+   "binding",
+   "remap",
+   "karabiner",
+   "elements",
+   "shift",
+   "space",
+   "backspace",
+   "sorcery",
+   "bring",
+   "frequently",
+   "used",
+   "editing",
+   "within",
+   "easier"
+  ],
+  "description": "Bring a frequently used editing key within easier reach.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/12bd0815f17093aa0451.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/eb4b51d0dc4b34212db1.png"
+   }
+  ],
+  "thumb": "library/thumbs/12bd0815f17093aa0451.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "key-bindings-and-keyboard-shortcuts-pin-2-shortcut-vs-keybinding-vs-vim",
+  "title": "Shortcut vs. Keybinding vs. Vim · Three Keyboard Philosophies",
+  "category": "Keyboard Sorcery",
+  "keywords": [
+   "vim",
+   "keybinding",
+   "keyboard",
+   "shortcuts",
+   "modes",
+   "shortcut",
+   "vs",
+   "three",
+   "philosophies",
+   "key",
+   "bindings",
+   "sorcery",
+   "keybindings",
+   "modal",
+   "keys",
+   "different",
+   "controlling",
+   "software",
+   "pin",
+   "compares",
+   "side",
+   "by",
+   "so",
+   "know",
+   "mental",
+   "model",
+   "each",
+   "app",
+   "expects",
+   "hands"
+  ],
+  "description": "Shortcuts, keybindings, and vim's modal keys are three different philosophies of controlling software. Pin 2 of 5 compares them side by side so you know which mental model each app expects from your hands.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/8d6468ebb8597ba8d9b3.png"
+   }
+  ],
+  "thumb": "library/thumbs/8d6468ebb8597ba8d9b3.webp",
+  "video": null,
+  "videoStatus": "recorded"
+ },
+ {
+  "id": "01-cookies-are-session-keys",
+  "title": "Spot cookie data in a copied curl command",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "web",
+   "privacy",
+   "cookies",
+   "curl",
+   "shell",
+   "browser",
+   "tokens",
+   "spot",
+   "cookie",
+   "data",
+   "copied",
+   "command",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "identify",
+   "section",
+   "before",
+   "sharing",
+   "request"
+  ],
+  "description": "Identify the cookie section before sharing a copied browser request.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/b403a5db40f4c88bfc6a.png"
+   }
+  ],
+  "thumb": "library/thumbs/b403a5db40f4c88bfc6a.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "pin2-comparison",
+  "title": "Symlink vs. Hard Link vs. Copy · What's the Difference?",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "symlink",
+   "vs",
+   "hard",
+   "link",
+   "copy",
+   "difference",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "pin",
+   "compares",
+   "all",
+   "three",
+   "survives",
+   "move",
+   "shares",
+   "disk",
+   "space",
+   "breaks",
+   "original",
+   "deleted",
+   "comparison",
+   "table",
+   "settles"
+  ],
+  "description": "Symlink, hard link, or copy? Pin 2 of 3 compares all three: what survives a move, what shares disk space, what breaks when the original is deleted. The comparison table that settles it.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/bb804b2560945def01af.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/4daa991ec12979c52252.png"
+   }
+  ],
+  "thumb": "library/thumbs/bb804b2560945def01af.webp",
+  "video": null,
+  "videoStatus": "recorded"
+ },
+ {
+  "id": "pin1-basics",
+  "title": "Symlinks Explained · ln -s Basics You'll Actually Remember",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "symlinks",
+   "explained",
+   "ln",
+   "basics",
+   "ll",
+   "actually",
+   "remember",
+   "symlink",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "finally",
+   "target",
+   "link",
+   "argument",
+   "goes",
+   "first",
+   "symbolic",
+   "stores",
+   "pin",
+   "card",
+   "ends",
+   "wait",
+   "order",
+   "era",
+   "forever"
+  ],
+  "description": "Symlinks finally explained: ln -s target link, which argument goes first, and what a symbolic link actually stores. Pin 1 of 3 · the basics card that ends the 'wait, which order?' era forever.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/89c810f3ba88177d68fb.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/4f7ec2a4e30df0c05797.png"
+   }
+  ],
+  "thumb": "library/thumbs/89c810f3ba88177d68fb.webp",
+  "video": null,
+  "videoStatus": "recorded"
+ },
+ {
+  "id": "pin2-fivehour",
+  "title": "The 5-Hour Claude Window · Visual Breakdown",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "5-hour",
+   "claude",
+   "window",
+   "visual",
+   "breakdown",
+   "ai",
+   "tools",
+   "tips",
+   "session",
+   "limit",
+   "fills",
+   "fast",
+   "during",
+   "intense",
+   "work",
+   "then",
+   "empties",
+   "completely",
+   "few",
+   "hours",
+   "later",
+   "see",
+   "exactly",
+   "short-fuse",
+   "counter",
+   "behaves",
+   "so",
+   "lunch",
+   "break",
+   "becomes",
+   "strategy"
+  ],
+  "description": "Visual breakdown of Claude's session limit: the 5-hour window fills fast during intense work, then empties completely a few hours later. See exactly how the short-fuse counter behaves so a lunch break becomes a strategy.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/ed821806d27db08cf4a0.png"
+   }
+  ],
+  "thumb": "library/thumbs/ed821806d27db08cf4a0.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "08-the-five-commands",
+  "title": "The Five Git Commands That Cut 34 GB Down to 13 GB",
+  "category": "Git Without Fear",
+  "keywords": [
+   "object",
+   "model",
+   "repository",
+   "commit",
+   "history",
+   "blob",
+   "tree",
+   "storage",
+   "git",
+   "five",
+   "commands",
+   "cut",
+   "34",
+   "gb",
+   "down",
+   "13",
+   "without",
+   "fear",
+   "add",
+   "pattern",
+   "gitignore",
+   "rm",
+   "cached",
+   "amend",
+   "reflog",
+   "expire",
+   "then",
+   "gc",
+   "prune",
+   "now",
+   "sequence",
+   "took"
+  ],
+  "description": "Add the pattern to gitignore, git rm --cached, commit --amend, reflog expire, then gc --prune=now. That sequence took .git from 34.25 GB to 13.55 GB with zero files removed from disk. Part 8 of 12 in How Git Really Stores Things.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/9a01a6ee52dd64ef1a45.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/95fe3736984acf3f6bc1.png"
+   }
+  ],
+  "thumb": "library/thumbs/9a01a6ee52dd64ef1a45.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "preview-sidecar-ascii-pin",
+  "title": "The Preview Sidecar Bug · ASCII Diagram Edition",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "preview",
+   "sidecar",
+   "bug",
+   "ascii",
+   "diagram",
+   "edition",
+   "redo",
+   "mac",
+   "tips",
+   "fixes",
+   "macos",
+   "terminal-style",
+   "file",
+   "collision",
+   "crash",
+   "glance",
+   "failure",
+   "chain",
+   "obvious",
+   "people",
+   "whose",
+   "brains",
+   "parse",
+   "box-drawing",
+   "faster",
+   "than",
+   "prose"
+  ],
+  "description": "The macOS Preview sidecar bug as a terminal-style ASCII diagram: file, sidecar, collision, crash · one glance and the failure chain is obvious. For people whose brains parse box-drawing faster than prose.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/37494528dced05b4eb3a.png"
+   }
+  ],
+  "thumb": "library/thumbs/37494528dced05b4eb3a.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "preview-sidecar-bug-explained",
+  "title": "The Preview Sidecar Bug · Why macOS Preview Corrupts Edits",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "preview",
+   "sidecar",
+   "bug",
+   "macos",
+   "corrupts",
+   "edits",
+   "redo",
+   "mac",
+   "tips",
+   "fixes",
+   "stores",
+   "hidden",
+   "files",
+   "they",
+   "collide",
+   "annotations",
+   "vanish",
+   "crash",
+   "app",
+   "explainer",
+   "maps",
+   "exactly",
+   "happens",
+   "so",
+   "fix",
+   "pin",
+   "makes",
+   "sense"
+  ],
+  "description": "macOS Preview stores edits in hidden sidecar files · and when they collide, your annotations vanish or crash the app. This explainer maps exactly how the sidecar bug happens, so the fix pin makes sense.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/bb5f8c780068649d0bc2.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/6365c5b2d61573cc77b3.png"
+   }
+  ],
+  "thumb": "library/thumbs/bb5f8c780068649d0bc2.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "empire-rainbow-console-explainer",
+  "title": "The Rainbow Console · Color-Coding Your Terminal Empire",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "rainbow",
+   "console",
+   "color-coding",
+   "terminal",
+   "empire",
+   "shortcuts",
+   "layout",
+   "monitor",
+   "everything",
+   "color-coded",
+   "panes",
+   "tell",
+   "project",
+   "server",
+   "state",
+   "glance",
+   "explainer",
+   "turning",
+   "plain",
+   "into",
+   "command",
+   "center",
+   "can",
+   "read",
+   "across",
+   "room"
+  ],
+  "description": "One rainbow console layout to monitor everything: color-coded panes tell you which project, which server, which state at a glance. The explainer for turning a plain terminal into a command center you can read across the room.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/77f343cc1ab937bd5a9a.png"
+   }
+  ],
+  "thumb": "library/thumbs/77f343cc1ab937bd5a9a.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "symlink-good-pin",
+  "title": "The Symlink Mental Model · One Picture, No More Confusion",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "symlink",
+   "mental",
+   "model",
+   "picture",
+   "no",
+   "more",
+   "confusion",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "one-picture",
+   "link",
+   "signpost",
+   "not",
+   "tunnel",
+   "standalone",
+   "pin",
+   "condenses",
+   "whole",
+   "ln",
+   "story",
+   "into",
+   "single",
+   "visual",
+   "ll",
+   "never",
+   "need",
+   "re-look-up"
+  ],
+  "description": "The one-picture symlink mental model: a link is a signpost, not a tunnel. This standalone pin condenses the whole ln -s story into a single visual you'll never need to re-look-up.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/093025897730cc00df54.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/3b37923f2202a4a6a44b.png"
+   }
+  ],
+  "thumb": "library/thumbs/093025897730cc00df54.webp",
+  "video": null,
+  "videoStatus": "recorded"
+ },
+ {
+  "id": "tmux-session-lifecycle",
+  "title": "The tmux Session Lifecycle · New, Detach, Attach, Kill",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "tmux",
+   "session",
+   "lifecycle",
+   "new",
+   "detach",
+   "attach",
+   "kill",
+   "terminal",
+   "shortcuts",
+   "full",
+   "pin",
+   "new-session",
+   "list",
+   "five",
+   "commands",
+   "make",
+   "sessions",
+   "immortal",
+   "mental",
+   "map",
+   "turns",
+   "mysterious",
+   "obvious"
+  ],
+  "description": "The full tmux session lifecycle on one pin: new-session, detach, list, attach, kill · the five commands that make terminal sessions immortal. The mental map that turns tmux from mysterious to obvious.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/bbeeaf1b2c5870489b15.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/aa502f34c3d10d64054a.png"
+   }
+  ],
+  "thumb": "library/thumbs/bbeeaf1b2c5870489b15.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "11-never-pay-this-again",
+  "title": "Three Ways to Keep Media Out of Git for Good",
+  "category": "Git Without Fear",
+  "keywords": [
+   "object",
+   "model",
+   "repository",
+   "commit",
+   "history",
+   "blob",
+   "tree",
+   "storage",
+   "git",
+   "three",
+   "ways",
+   "keep",
+   "media",
+   "out",
+   "good",
+   "without",
+   "fear",
+   "gitignore",
+   "written",
+   "before",
+   "first",
+   "lfs",
+   "storing",
+   "pointer",
+   "instead",
+   "bytes",
+   "external",
+   "drive",
+   "source",
+   "truth",
+   "pick",
+   "early"
+  ],
+  "description": "A gitignore written before the first commit, Git LFS storing a pointer instead of bytes, or an external drive as the source of truth. Pick one early, because retrofitting costs a history rewrite. Part 11 of 12 in How Git Really Stores Things.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/1f25f7017b2a2806bd88.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/484a246d99a40b19c776.png"
+   }
+  ],
+  "thumb": "library/thumbs/1f25f7017b2a2806bd88.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "iterm2-tmux-mouse-reporting-pin-v2",
+  "title": "tmux + iTerm2 Mouse Setup · The Complete Config",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "tmux",
+   "iterm2",
+   "mouse",
+   "setup",
+   "complete",
+   "config",
+   "terminal",
+   "shortcuts",
+   "reporting",
+   "scroll",
+   "passthrough",
+   "text",
+   "selection",
+   "still",
+   "copies",
+   "version",
+   "pin",
+   "every",
+   "setting",
+   "card"
+  ],
+  "description": "The complete tmux + iTerm2 mouse config: reporting, scroll passthrough, and text selection that still copies. Version 2 of the mouse setup pin with every setting on one card.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/b9cde037c1ab8d432411.png"
+   }
+  ],
+  "thumb": "library/thumbs/b9cde037c1ab8d432411.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "tmux-detach-ctrl-b-d",
+  "title": "tmux Detach · Ctrl+B D and Your Session Lives On",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "tmux",
+   "detach",
+   "ctrl+b",
+   "session",
+   "lives",
+   "terminal",
+   "shortcuts",
+   "then",
+   "detaches",
+   "everything",
+   "keeps",
+   "running",
+   "while",
+   "close",
+   "laptop",
+   "single",
+   "most",
+   "important",
+   "move",
+   "pin",
+   "shows",
+   "survives",
+   "reattach",
+   "command",
+   "brings",
+   "all",
+   "back"
+  ],
+  "description": "Ctrl+B then D detaches your tmux session · everything keeps running while you close the laptop. The single most important tmux move: this pin shows detach, what survives, and the reattach command that brings it all back.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/6c8f7ae48e2d823b0310.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/e6a6aa137eafedc77a8d.png"
+   }
+  ],
+  "thumb": "library/thumbs/6c8f7ae48e2d823b0310.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "iterm2-tmux-mouse-reporting-pin",
+  "title": "tmux Mouse Reporting in iTerm2 · Make Clicks Work",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "tmux",
+   "mouse",
+   "reporting",
+   "iterm2",
+   "make",
+   "clicks",
+   "work",
+   "terminal",
+   "shortcuts",
+   "doing",
+   "nothing",
+   "under",
+   "needs",
+   "enabling",
+   "both",
+   "sides",
+   "pin",
+   "shows",
+   "option",
+   "setting",
+   "click",
+   "scroll",
+   "pane-resize",
+   "all"
+  ],
+  "description": "Mouse clicks doing nothing in tmux under iTerm2? Mouse reporting needs enabling on both sides. This pin shows the tmux option and iTerm2 setting that make click, scroll, and pane-resize all work.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/e83d3f5302bdc46e0b1b.png"
+   }
+  ],
+  "thumb": "library/thumbs/e83d3f5302bdc46e0b1b.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "tmux-pageup-crash-fix",
+  "title": "Troubleshoot a tmux Page Up crash",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "tmux",
+   "pageup",
+   "crash",
+   "fix",
+   "terminal",
+   "shortcuts",
+   "trace",
+   "happens",
+   "page-scrolling",
+   "shortcut",
+   "interrupts",
+   "session"
+  ],
+  "description": "Trace what happens when a page-scrolling shortcut interrupts a tmux session.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/c4f753bdcc69bd330941.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/40f71ddd3c74a36d896d.png"
+   }
+  ],
+  "thumb": "library/thumbs/c4f753bdcc69bd330941.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "tmux-status-line-anatomy",
+  "title": "Read a tmux status line",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "tmux",
+   "status",
+   "line",
+   "anatomy",
+   "terminal",
+   "shortcuts",
+   "identify",
+   "separate",
+   "fields"
+  ],
+  "description": "Identify the separate fields that make up the terminal status bar.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/0d67415921320480f4eb.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/db19c3a3fdb338c3364f.png"
+   }
+  ],
+  "thumb": "library/thumbs/0d67415921320480f4eb.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "transcribe-tree",
+  "title": "Transcribe a Whole Folder Tree in Minutes",
+  "category": "Local Voice & Dictation",
+  "keywords": [
+   "transcribe",
+   "whole",
+   "folder",
+   "tree",
+   "minutes",
+   "local",
+   "voice",
+   "dictation",
+   "start",
+   "process",
+   "recordings",
+   "nested",
+   "underneath"
+  ],
+  "description": "Start from one folder and process the recordings nested underneath it.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/fe08db7da2b68326165d.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/f726831a6b50faee8c88.png"
+   },
+   {
+    "label": "Grayscale",
+    "src": "library/art/9a0adfa0dd01c169c21f.png"
+   }
+  ],
+  "thumb": "library/thumbs/fe08db7da2b68326165d.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "10-two-times-you-must-not",
+  "title": "Two Cases Where Rewriting Git History Will Not Work",
+  "category": "Git Without Fear",
+  "keywords": [
+   "object",
+   "model",
+   "repository",
+   "commit",
+   "history",
+   "blob",
+   "tree",
+   "storage",
+   "git",
+   "two",
+   "cases",
+   "where",
+   "rewriting",
+   "will",
+   "not",
+   "work",
+   "without",
+   "fear",
+   "tip",
+   "fails",
+   "situations",
+   "branch",
+   "was",
+   "already",
+   "pushed",
+   "diverge",
+   "remote",
+   "older",
+   "still",
+   "holds",
+   "be",
+   "freed"
+  ],
+  "description": "Rewriting the tip commit fails in two situations: a branch that was already pushed will diverge from the remote, and a blob an older commit still holds will not be freed at all. 8.21 GB was left alone for these reasons. Part 10 of 12 in How Git Really Stores Things.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/7b1361f6b55d572c9c9d.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/473a7ab3091209fc8d02.png"
+   }
+  ],
+  "thumb": "library/thumbs/7b1361f6b55d572c9c9d.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "two-key-app-launchers",
+  "title": "Launch Mac apps with two keys",
+  "category": "Keyboard Sorcery",
+  "keywords": [
+   "custom",
+   "keyboard",
+   "macos",
+   "shortcut",
+   "key",
+   "binding",
+   "remap",
+   "karabiner",
+   "elements",
+   "two",
+   "app",
+   "launchers",
+   "sorcery",
+   "assign",
+   "short",
+   "combinations",
+   "apps",
+   "open",
+   "throughout"
+  ],
+  "description": "Assign short key combinations to apps you open throughout the day.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/13874dae60b8f3cca579.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/8b5173d291d1f7c68bc1.png"
+   }
+  ],
+  "thumb": "library/thumbs/13874dae60b8f3cca579.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "pin1-overview",
+  "title": "Two Kinds of Claude Limits · A Visual Guide",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "two",
+   "kinds",
+   "claude",
+   "limits",
+   "visual",
+   "guide",
+   "ai",
+   "tools",
+   "tips",
+   "usage",
+   "system",
+   "every",
+   "message",
+   "moves",
+   "counters",
+   "once",
+   "fast-refilling",
+   "5-hour",
+   "session",
+   "meter",
+   "slow",
+   "7-day",
+   "budget",
+   "knowing",
+   "re",
+   "burning",
+   "changes",
+   "plan",
+   "ai-heavy",
+   "workdays"
+  ],
+  "description": "A visual guide to Claude AI's usage system: every message moves two counters at once · a fast-refilling 5-hour session meter and a slow 7-day budget. Knowing which one you're burning changes how you plan AI-heavy workdays.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/265f30a0e35f32afae5a.png"
+   }
+  ],
+  "thumb": "library/thumbs/265f30a0e35f32afae5a.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "vifm-rainbow",
+  "title": "Navigate files with vifm",
+  "category": "Vim, But Make It Make Sense",
+  "keywords": [
+   "vifm",
+   "vim",
+   "but",
+   "make",
+   "sense",
+   "keyboard",
+   "commands",
+   "moving",
+   "terminal",
+   "file",
+   "manager"
+  ],
+  "description": "Find the keyboard commands for moving through a terminal file manager.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/d6ad29eebca2b0a91d3b.png"
+   },
+   {
+    "label": "Grayscale",
+    "src": "library/art/cf3ec1c6f06b5ca82c90.png"
+   },
+   {
+    "label": "Pink",
+    "src": "library/art/7af3b0b11c37385aeac5.png"
+   }
+  ],
+  "thumb": "library/thumbs/d6ad29eebca2b0a91d3b.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "vifm-rainbow-orbitron",
+  "title": "Navigate files with vifm · Orbitron edition",
+  "category": "Vim, But Make It Make Sense",
+  "keywords": [
+   "vifm",
+   "vim",
+   "but",
+   "make",
+   "sense",
+   "read",
+   "same",
+   "keyboard",
+   "alternate",
+   "display",
+   "typeface"
+  ],
+  "description": "Read the same keyboard map with the alternate display typeface.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/8a5783c94a3c6100d1b0.png"
+   }
+  ],
+  "thumb": "library/thumbs/8a5783c94a3c6100d1b0.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "vifm-overview",
+  "title": "vifm · The File Manager That Speaks Vim",
+  "category": "Vim, But Make It Make Sense",
+  "keywords": [
+   "vifm",
+   "file",
+   "manager",
+   "speaks",
+   "vim",
+   "but",
+   "make",
+   "sense",
+   "terminal",
+   "full",
+   "keybindings",
+   "hjkl",
+   "navigation",
+   "visual",
+   "selection",
+   "commands",
+   "files",
+   "overview",
+   "pin",
+   "panes",
+   "motions",
+   "hands",
+   "feel",
+   "instantly",
+   "home"
+  ],
+  "description": "vifm is a terminal file manager with full vim keybindings: hjkl navigation, visual selection, :commands on files. The overview pin · panes, motions, and why vim hands feel instantly at home.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/ee7b2f56342300ce93f7.png"
+   }
+  ],
+  "thumb": "library/thumbs/ee7b2f56342300ce93f7.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "vim-folding-06-settings",
+  "title": "Vim Fold Settings · foldmethod and Making Folds Stick",
+  "category": "Vim, But Make It Make Sense",
+  "keywords": [
+   "vim",
+   "fold",
+   "settings",
+   "foldmethod",
+   "making",
+   "folds",
+   "stick",
+   "but",
+   "make",
+   "sense",
+   "automatic",
+   "persistent",
+   "options",
+   "indent",
+   "syntax",
+   "marker",
+   "expr",
+   "foldlevelstart",
+   "saving",
+   "state",
+   "views",
+   "series",
+   "set",
+   "once",
+   "forever"
+  ],
+  "description": "Make vim folds automatic and persistent: foldmethod options (indent, syntax, marker, expr), foldlevelstart, and saving fold state with views. Series 6/6 · set it once, fold forever.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/3ee6cb8bd71b44b1332a.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/718a630d323925e8d4de.png"
+   }
+  ],
+  "thumb": "library/thumbs/3ee6cb8bd71b44b1332a.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "vim-folding-01-cheatsheet",
+  "title": "Vim Folding Commands · The Cheat Sheet",
+  "category": "Vim, But Make It Make Sense",
+  "keywords": [
+   "vim",
+   "folding",
+   "commands",
+   "cheat",
+   "sheet",
+   "but",
+   "make",
+   "sense",
+   "zf",
+   "create",
+   "zo",
+   "zc",
+   "open",
+   "close",
+   "za",
+   "toggle",
+   "zr",
+   "zm",
+   "all",
+   "folds",
+   "zj",
+   "zk",
+   "jump",
+   "series",
+   "command",
+   "map",
+   "hiding",
+   "code",
+   "notes",
+   "fast"
+  ],
+  "description": "Vim folding on one cheat sheet: zf to create, zo/zc to open and close, za to toggle, zR/zM for all folds, zj/zk to jump. Series 1/6 · the command map for hiding code and notes fast.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/8a0d573e3946b5724087.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/e99d86d3381b800e96f8.png"
+   }
+  ],
+  "thumb": "library/thumbs/8a0d573e3946b5724087.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "vim-join-lines-pin",
+  "title": "Vim J · Join Lines Without Losing Your Mind",
+  "category": "Vim, But Make It Make Sense",
+  "keywords": [
+   "vim",
+   "join",
+   "lines",
+   "without",
+   "losing",
+   "mind",
+   "but",
+   "make",
+   "sense",
+   "joins",
+   "smart",
+   "spacing",
+   "gj",
+   "raw",
+   "add",
+   "count",
+   "collapse",
+   "whole",
+   "paragraph",
+   "keystroke",
+   "join-lines",
+   "card",
+   "printable",
+   "black-and-white",
+   "reference",
+   "edition"
+  ],
+  "description": "Vim's J joins lines with smart spacing; gJ joins them raw. Add a count and collapse a whole paragraph in one keystroke. The join-lines card · printable black-and-white reference edition.",
+  "images": [
+   {
+    "label": "Alternate",
+    "src": "library/art/f5039700fa43dff9683f.png"
+   }
+  ],
+  "thumb": "library/thumbs/f5039700fa43dff9683f.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "key-bindings-and-keyboard-shortcuts-pin-3-vim-modes-explained",
+  "title": "Vim Modes Explained · Normal, Insert, Visual, Command",
+  "category": "Keyboard Sorcery",
+  "keywords": [
+   "vim",
+   "keybinding",
+   "keyboard",
+   "shortcuts",
+   "modes",
+   "explained",
+   "normal",
+   "insert",
+   "visual",
+   "command",
+   "key",
+   "bindings",
+   "sorcery",
+   "finally",
+   "moving",
+   "typing",
+   "selecting",
+   "everything",
+   "else",
+   "pin",
+   "shows",
+   "mode-switching",
+   "turns",
+   "into",
+   "language",
+   "diagram",
+   "makes",
+   "click"
+  ],
+  "description": "Vim's modes finally explained: Normal for moving, Insert for typing, Visual for selecting, Command for everything else. Pin 3 of 5 shows how mode-switching turns a keyboard into a language · the diagram that makes vim click.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/09a0077824bc2d5a853b.png"
+   }
+  ],
+  "thumb": "library/thumbs/09a0077824bc2d5a853b.webp",
+  "video": null,
+  "videoStatus": "recorded"
+ },
+ {
+  "id": "03-replay-is-the-risk",
+  "title": "What a site remembers before login",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "privacy",
+   "session",
+   "cookie",
+   "state",
+   "browser",
+   "site",
+   "remembers",
+   "before",
+   "login",
+   "curl",
+   "cookies",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "logged-out",
+   "retain",
+   "preferences",
+   "partial"
+  ],
+  "description": "See why a logged-out browser can retain preferences and partial session state.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/27c37610a5ce044f8477.png"
+   }
+  ],
+  "thumb": "library/thumbs/27c37610a5ce044f8477.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "key-bindings-and-keyboard-shortcuts-pin-1-what-is-a-keybinding",
+  "title": "What Is a Keybinding, Really? · Keyboard Layers Explained",
+  "category": "Keyboard Sorcery",
+  "keywords": [
+   "vim",
+   "keybinding",
+   "keyboard",
+   "shortcuts",
+   "modes",
+   "really",
+   "layers",
+   "explained",
+   "key",
+   "bindings",
+   "sorcery",
+   "vs",
+   "shortcut",
+   "pin",
+   "series",
+   "draws",
+   "map",
+   "keys",
+   "apps",
+   "understanding",
+   "stack",
+   "makes",
+   "every",
+   "tool",
+   "learnable",
+   "start",
+   "here"
+  ],
+  "description": "What is a keybinding vs. a shortcut? Pin 1 of 5 in the keyboard sorcery series draws the map: keys → bindings → layers → apps, and why understanding the stack makes every tool learnable. Start here.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/9b644dd875db92e31cbd.png"
+   }
+  ],
+  "thumb": "library/thumbs/9b644dd875db92e31cbd.webp",
+  "video": null,
+  "videoStatus": "recorded"
+ },
+ {
+  "id": "shell-quotes-cheat-sheet",
+  "title": "When to use single or double shell quotes",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "quoting",
+   "escape",
+   "variables",
+   "bash",
+   "zsh",
+   "shell",
+   "terminal",
+   "use",
+   "single",
+   "double",
+   "quotes",
+   "cheat",
+   "sheet",
+   "shortcuts",
+   "literal",
+   "text",
+   "variable",
+   "expansion",
+   "argument",
+   "boundaries"
+  ],
+  "description": "Compare literal text, variable expansion and argument boundaries in a shell.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/804443d833fbe7246f44.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/ed379db98bec5cd55989.png"
+   }
+  ],
+  "thumb": "library/thumbs/804443d833fbe7246f44.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "07-why-git-gc-freed-zero",
+  "title": "Why git gc Freed Exactly Zero Bytes",
+  "category": "Git Without Fear",
+  "keywords": [
+   "object",
+   "model",
+   "repository",
+   "commit",
+   "history",
+   "blob",
+   "tree",
+   "storage",
+   "git",
+   "gc",
+   "freed",
+   "exactly",
+   "zero",
+   "bytes",
+   "without",
+   "fear",
+   "garbage",
+   "collection",
+   "deletes",
+   "unreachable",
+   "objects",
+   "only",
+   "across",
+   "repos",
+   "measured",
+   "00",
+   "gb",
+   "would",
+   "have",
+   "nothing",
+   "all",
+   "diagram"
+  ],
+  "description": "Git garbage collection deletes unreachable objects only. Across repos measured at 0.00 GB of unreachable history, gc would have freed nothing at all. This diagram shows what counts as reachable and why. Part 7 of 12 in How Git Really Stores Things.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/48b88aed46e3d61fb303.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/f4f3ee806d229491e58a.png"
+   }
+  ],
+  "thumb": "library/thumbs/48b88aed46e3d61fb303.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "03-why-code-history-is-free",
+  "title": "Why Git History Is Almost Free for Code",
+  "category": "Git Without Fear",
+  "keywords": [
+   "object",
+   "model",
+   "repository",
+   "commit",
+   "history",
+   "blob",
+   "tree",
+   "storage",
+   "git",
+   "almost",
+   "free",
+   "code",
+   "without",
+   "fear",
+   "two",
+   "versions",
+   "python",
+   "file",
+   "differ",
+   "by",
+   "three",
+   "lines",
+   "so",
+   "packfile",
+   "stores",
+   "second",
+   "delta",
+   "instead",
+   "copy",
+   "restore",
+   "can",
+   "rebuild"
+  ],
+  "description": "Two versions of a Python file differ by three lines, so git's packfile stores the second one as a delta instead of a second copy. That is why git restore can rebuild 8,193 files in seconds without downloading anything. Part 3 of 12 in How Git Really Stores Things.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/03b71fab23cd9b3cf778.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/b65ad0e5d786000e502d.png"
+   }
+  ],
+  "thumb": "library/thumbs/03b71fab23cd9b3cf778.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "04-why-media-is-the-opposite",
+  "title": "Why Git Is a Disaster for Video, PNG, and PSD Files",
+  "category": "Git Without Fear",
+  "keywords": [
+   "object",
+   "model",
+   "repository",
+   "commit",
+   "history",
+   "blob",
+   "tree",
+   "storage",
+   "git",
+   "disaster",
+   "video",
+   "png",
+   "psd",
+   "files",
+   "without",
+   "fear",
+   "media",
+   "formats",
+   "already",
+   "compressed",
+   "so",
+   "changing",
+   "frame",
+   "shifts",
+   "every",
+   "byte",
+   "no",
+   "delta",
+   "possible",
+   "stores",
+   "full",
+   "new"
+  ],
+  "description": "Media formats are already compressed, so changing one frame shifts every byte and no delta is possible. Git stores a full new copy on every export. Three saves of one 240 MB video means 720 MB of history. Part 4 of 12 in How Git Really Stores Things.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/143884605dc08337fd81.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/e8be07803b280f4e0cd5.png"
+   }
+  ],
+  "thumb": "library/thumbs/143884605dc08337fd81.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "04-csrf-token-plus-session",
+  "title": "Why sharing session cookies carries risk",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "web",
+   "privacy",
+   "curl",
+   "replay",
+   "browser",
+   "cookie",
+   "sessions",
+   "sharing",
+   "session",
+   "cookies",
+   "carries",
+   "risk",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "learn",
+   "copying",
+   "expose",
+   "context"
+  ],
+  "description": "Learn why copying a cookie can expose the context of a browser session.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/2cc481f23f95eef1af24.png"
+   }
+  ],
+  "thumb": "library/thumbs/2cc481f23f95eef1af24.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "mac-menu-bar-disappearing",
+  "title": "Why the Mac menu bar disappears",
+  "category": "Mac Tips & Fixes",
+  "keywords": [
+   "macos",
+   "display",
+   "menu",
+   "bar",
+   "troubleshooting",
+   "diagnostics",
+   "crash",
+   "fix",
+   "mac",
+   "disappears",
+   "tips",
+   "fixes",
+   "trace",
+   "settings",
+   "state",
+   "missing"
+  ],
+  "description": "Trace the settings and display state behind a missing Mac menu bar.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/f6b0c4951a41431d1575.png"
+   }
+  ],
+  "thumb": "library/thumbs/f6b0c4951a41431d1575.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "pin-04",
+  "title": "Why two mouse buttons never appear",
+  "category": "Dev Desk & Gear",
+  "keywords": [
+   "karabiner",
+   "mouse",
+   "gaming",
+   "button",
+   "remap",
+   "shortcuts",
+   "two",
+   "buttons",
+   "never",
+   "appear",
+   "redragon",
+   "dev",
+   "desk",
+   "gear"
+  ],
+  "description": "Why two mouse buttons never appear.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/2f59d6f0f1792c03f9fd.png"
+   }
+  ],
+  "thumb": "library/thumbs/2f59d6f0f1792c03f9fd.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "backup-dashboard-purpose",
+  "title": "Why You Need a Backup Dashboard · One Screen for Every Backup",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "need",
+   "backup",
+   "dashboard",
+   "screen",
+   "every",
+   "rclone",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "puts",
+   "job",
+   "cloud",
+   "sync",
+   "local",
+   "drives",
+   "off-site",
+   "copies",
+   "live",
+   "status",
+   "stop",
+   "discovering",
+   "failed",
+   "backups",
+   "months",
+   "later",
+   "here",
+   "single",
+   "pane",
+   "glass",
+   "data",
+   "looks"
+  ],
+  "description": "A backup dashboard puts every backup job · cloud sync, local drives, off-site copies · on one screen with live status. Stop discovering failed backups months later; here's what a single pane of glass for your data looks like.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/3d5cb6f4f19b4d1e43c4.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/ad919a17d48899f584c7.png"
+   }
+  ],
+  "thumb": "library/thumbs/3d5cb6f4f19b4d1e43c4.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "xan-xlsx-to-csv-rainbow-console-pin",
+  "title": "xan · Convert xlsx to CSV at the Command Line",
+  "category": "CLI Tools Worth Knowing",
+  "keywords": [
+   "xan",
+   "convert",
+   "xlsx",
+   "csv",
+   "command",
+   "line",
+   "cli",
+   "tools",
+   "worth",
+   "knowing",
+   "converts",
+   "excel",
+   "files",
+   "then",
+   "slices",
+   "filters",
+   "pretty-prints",
+   "without",
+   "opening",
+   "spreadsheet",
+   "xlsx-to-csv",
+   "syntax",
+   "pin",
+   "fastest",
+   "toolkit",
+   "terminal"
+  ],
+  "description": "xan converts Excel files to CSV in one command · then slices, filters, and pretty-prints them without opening a spreadsheet. The xlsx-to-csv syntax pin for the fastest CSV toolkit in the terminal.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/f93cca1c96efe0eeb7d8.png"
+   }
+  ],
+  "thumb": "library/thumbs/f93cca1c96efe0eeb7d8.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "transcriber-speak-it-types",
+  "title": "You Speak, It Types · How Local Dictation Flows",
+  "category": "AI Tools & Claude Tips",
+  "keywords": [
+   "speak",
+   "types",
+   "local",
+   "dictation",
+   "flows",
+   "transcriber",
+   "ai",
+   "tools",
+   "claude",
+   "tips",
+   "flow",
+   "behind",
+   "audio",
+   "on-device",
+   "model",
+   "text",
+   "out",
+   "cursor",
+   "latency",
+   "low",
+   "enough",
+   "think",
+   "loud",
+   "how-it-works",
+   "pin",
+   "voice-first",
+   "computing"
+  ],
+  "description": "The flow behind local dictation: audio in, on-device model, text out at your cursor · with latency low enough to think out loud. The how-it-works pin for voice-first computing.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/190589b5f8ab521cd266.png"
+   },
+   {
+    "label": "Alternate",
+    "src": "library/art/c01c93e1c6e2a4b36bbf.png"
+   }
+  ],
+  "thumb": "library/thumbs/190589b5f8ab521cd266.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ },
+ {
+  "id": "zsh-history-h50-pin",
+  "title": "zsh History Tricks · h50 and Instant Command Recall",
+  "category": "Terminal Shortcuts",
+  "keywords": [
+   "zsh",
+   "history",
+   "tricks",
+   "h50",
+   "instant",
+   "command",
+   "recall",
+   "terminal",
+   "shortcuts",
+   "last",
+   "50",
+   "commands",
+   "alias",
+   "pipes",
+   "through",
+   "pager",
+   "numbered",
+   "searchable",
+   "pin",
+   "shows",
+   "plus",
+   "settings",
+   "make",
+   "remember",
+   "everything",
+   "forever"
+  ],
+  "description": "Recall your last 50 commands with one alias: h50 pipes zsh history through your pager, numbered and searchable. This pin shows the alias plus the history settings that make zsh remember everything, forever.",
+  "images": [
+   {
+    "label": "Original",
+    "src": "library/art/97b72fc18b75c7edc6bb.png"
+   }
+  ],
+  "thumb": "library/thumbs/97b72fc18b75c7edc6bb.webp",
+  "video": null,
+  "videoStatus": "forthcoming"
+ }
+]
